@@ -25,6 +25,7 @@ Only high-value anime, manga and comics developments, editorially selected.
 | :---: |
 | <img src=".github/assets/screenshot-phone.png" alt="Comics Newsroom phone screenshot" width="300" /> |
 
+
 </div>
 
 ## Editorial policy
@@ -150,12 +151,11 @@ The Manga relevance filter now recognizes Webtoon, webcomic, digital comic, manh
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Runtime | GitHub Actions |
-| Language | Python |
-| Publishing | Telegram Bot API |
-| Editorial AI | Cerebras |
+- **Runtime** — GitHub Actions
+- **Language** — Python
+- **Publishing** — Telegram Bot API
+- **Editorial AI** — Cerebras
+
 
 ## Author
 
@@ -165,14 +165,13 @@ The Manga relevance filter now recognizes Webtoon, webcomic, digital comic, manh
 
 ## Features
 
-| Feature | What it does |
-| --- | --- |
-| Discovery | Finds fresh comics newsroom stories from trusted sources |
-| Editorial ranking | Scores and selects only high-value items |
-| Verification | Checks facts and sources before publishing |
-| Image cards | Clean photo cards with source branding |
-| Scheduling | Runs automatically on GitHub Actions |
-| Deduplication | Never repeats the same story |
+- **Discovery** — Finds fresh comics newsroom stories from trusted sources
+- **Editorial ranking** — Scores and selects only high-value items
+- **Verification** — Checks facts and sources before publishing
+- **Image cards** — Clean photo cards with source branding
+- **Scheduling** — Runs automatically on GitHub Actions
+- **Deduplication** — Never repeats the same story
+
 
 ## How it works
 
