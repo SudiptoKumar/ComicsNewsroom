@@ -2,92 +2,92 @@
   "feeds": {
     "https://www.animenewsnetwork.com/all/rss.xml": {
       "etag": null,
-      "last_modified": "Thu, 17 Dec 2026 17:52:26 GMT",
-      "last_checked": "2026-12-20T02:51:36.037887+06:00",
+      "last_modified": "Thu, 17 Dec 2026 17:54:11 GMT",
+      "last_checked": "2026-12-20T05:43:14.481308+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://animecorner.me/feed/": {
       "etag": "W/\"6c627f0800feb18c658ad1485a8025bb\"",
       "last_modified": "Sat, 19 Dec 2026 16:55:02 GMT",
-      "last_checked": "2026-12-20T02:51:36.258862+06:00",
+      "last_checked": "2026-12-20T05:43:14.697006+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://myanimelist.net/rss/news.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-20T02:51:37.134740+06:00",
+      "last_checked": "2026-12-20T05:43:14.920062+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.animehunch.com/feed/": {
       "etag": "W/\"7d69fda71c54d2c23aa1667570240efc\"",
       "last_modified": "Sat, 19 Dec 2026 10:32:44 GMT",
-      "last_checked": "2026-12-20T02:51:38.334273+06:00",
+      "last_checked": "2026-12-20T05:43:15.983821+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://animeuknews.net/feed/": {
       "etag": "\"d81f8070f0e36e6080a9dbee9ec416e3\"",
       "last_modified": "Fri, 23 Oct 2026 10:15:43 GMT",
-      "last_checked": "2026-12-20T02:51:38.611897+06:00",
-      "fail_count": 157,
+      "last_checked": "2026-12-20T05:43:16.372688+06:00",
+      "fail_count": 158,
       "alerted": true
     },
     "https://www.otakuusamagazine.com/feed/": {
       "etag": "W/\"0a9a8d8a02a4a7fffc173571a288a89f\"",
       "last_modified": "Fri, 18 Dec 2026 18:50:00 GMT",
-      "last_checked": "2026-12-20T02:51:38.926372+06:00",
+      "last_checked": "2026-12-20T05:43:16.873621+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://comicbook.com/feed/": {
-      "etag": "W/\"6776c551112db76e4543e5c9091fa184\"",
-      "last_modified": "Sat, 19 Dec 2026 20:49:40 GMT",
-      "last_checked": "2026-12-20T02:51:39.079261+06:00",
+      "etag": "W/\"cf07c2d08a67b91fb12b6b0e99f4581d\"",
+      "last_modified": "Sat, 19 Dec 2026 22:50:08 GMT",
+      "last_checked": "2026-12-20T05:43:16.979243+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://bleedingcool.com/comics/feed/": {
-      "etag": "W/\"6b26dacd-69df\"",
-      "last_modified": "Sat, 19 Dec 2026 19:28:13 GMT",
-      "last_checked": "2026-12-20T02:51:41.123605+06:00",
+      "etag": "W/\"6b271342-6957\"",
+      "last_modified": "Sat, 19 Dec 2026 23:29:06 GMT",
+      "last_checked": "2026-12-20T05:43:20.585166+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.comicsbeat.com/feed/": {
       "etag": "W/\"a4d2f99bf59a680e4514ba0fee6875a3\"",
       "last_modified": "Sat, 19 Dec 2026 17:30:37 GMT",
-      "last_checked": "2026-12-20T02:51:41.863681+06:00",
+      "last_checked": "2026-12-20T05:43:21.841336+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://aiptcomics.com/feed/": {
       "etag": "W/\"9c833c33a745752ddc289a593d6a1034\"",
       "last_modified": "Sat, 19 Dec 2026 11:03:35 GMT",
-      "last_checked": "2026-12-20T02:51:42.176334+06:00",
+      "last_checked": "2026-12-20T05:43:21.947521+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.cbr.com/feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-20T02:51:42.395568+06:00",
+      "last_checked": "2026-12-20T05:43:22.236194+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.superherohype.com/feed": {
       "etag": "W/\"99e742bf3b84ed0f7238a229b152de94\"",
       "last_modified": "Sat, 19 Dec 2026 06:23:21 GMT",
-      "last_checked": "2026-12-20T02:51:42.727158+06:00",
+      "last_checked": "2026-12-20T05:43:22.619904+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.toei-animation.com/news/feed/": {
       "etag": "\"73daa2d05a4cc870670ee7b7f0c2b704\"",
       "last_modified": "Fri, 18 Dec 2026 10:00:03 GMT",
-      "last_checked": "2026-12-20T02:51:44.265248+06:00",
+      "last_checked": "2026-12-20T05:43:23.908420+06:00",
       "fail_count": 0,
       "alerted": false
     }
@@ -10824,7 +10824,7 @@
       "priority_rank": 3,
       "sector": "Anime",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.777455+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.787411+06:00",
       "learning_pattern": "",
       "event_key": "phantom busters anime reveals character visual|Major Trailer / PV|revealed and jump festa 2027 chika",
       "event_status": "reported"
@@ -10882,7 +10882,7 @@
       "priority_rank": 3,
       "sector": "Anime",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.777499+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.787490+06:00",
       "learning_pattern": "",
       "event_key": "ultimate exorcist kiyoshi anime reveals first main|Major Trailer / PV|2028 date the has revealed its jump",
       "event_status": "reported",
@@ -11142,27 +11142,27 @@
       "discovery": "rss",
       "date_estimated": false,
       "source_class": "reported",
-      "status": "retryable",
+      "status": "rejected",
       "first_seen": "2026-12-19T09:48:43.199277+06:00",
       "last_seen": "2026-12-19T22:29:53.302628+06:00",
-      "importance_score": 82,
+      "importance_score": 86,
       "priority_type": "New Season / Sequel",
       "priority_tier": 1,
       "priority_rank": 2,
       "sector": "Anime",
-      "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.774496+06:00",
+      "rank_reason": "Season 3 date confirmed for the Urusei Yatsura reboot, a major anime continuation.",
+      "last_ranked_at": "2026-12-20T05:45:10.778776+06:00",
       "learning_pattern": "",
-      "event_key": "a major anime reboot s english finally confirms|New Season / Sequel|date image courtesy david the urusei yatsura all set return with its based 1970s manga the legendary rumiko takahashi the always considered classic even though didn receive worthy adaptation until 2022 takahashi one the most renowned manga creators all time having",
-      "event_status": "reported",
-      "processing_at": "2026-12-19T09:52:17.503444+06:00",
-      "processing_rank": 4,
-      "selected_at": "2026-12-19T09:52:37.459283+06:00",
-      "content_retry_count": 1,
+      "event_key": "urusei_yatsura_s3_release",
+      "event_status": "announced",
+      "processing_at": "2026-12-20T05:48:30.732401+06:00",
+      "processing_rank": 11,
+      "selected_at": "2026-12-20T05:48:50.843229+06:00",
+      "content_retry_count": 2,
+      "retry_exhausted": true,
+      "rejected_at": "2026-12-20T05:49:10.775190+06:00",
       "failure_stage": "claim_verification",
-      "failure_reason": "AI/source verification rejected story",
-      "retry_at": "2026-12-19T15:55:17.650983+06:00",
-      "retry_exhausted": false
+      "failure_reason": "AI/source verification rejected story"
     },
     "comicbook.com/comics/list/5-image-comics-you-missed-this-year-that-are-2026s-must-reads": {
       "title": "5 Image Comics You Missed This Year That Are 2026’s Must Reads",
@@ -11240,7 +11240,7 @@
       "priority_rank": 3,
       "sector": "Anime",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.773577+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.782392+06:00",
       "learning_pattern": "",
       "event_key": "narnia director breaks silence backlash meryl streep s aslan voice calls recasting the character|Major Trailer / PV|for image courtesy netflix greta gerwig clearly making some creative choices with her adaptation magician nephew there way she ever please fans book who like far more literal minded but she has addressed reaction recently for netflix",
       "event_status": "reported",
@@ -11268,16 +11268,16 @@
       "status": "retryable",
       "first_seen": "2026-12-19T09:48:43.592002+06:00",
       "last_seen": "2026-12-19T22:29:53.689704+06:00",
-      "importance_score": 88,
-      "priority_type": "New Season / Sequel",
+      "importance_score": 84,
+      "priority_type": "Major Trailer / PV",
       "priority_tier": 1,
-      "priority_rank": 2,
+      "priority_rank": 3,
       "sector": "Anime",
-      "rank_reason": "Season 2 date and trailer confirmed for legendary shonen reboot, a major fan‑awaited continuation.",
-      "last_ranked_at": "2026-12-20T02:53:07.772073+06:00",
+      "rank_reason": "AI ranking omitted candidate",
+      "last_ranked_at": "2026-12-20T05:45:10.782624+06:00",
       "learning_pattern": "",
-      "event_key": "legendary_reboot_s2_2027",
-      "event_status": "announced",
+      "event_key": "legendary anime reboot confirms new watch|New Season / Sequel|date with image courtesy wit studio the one the most shonen all set return 2027 with second the winter 2027 lineup less than month away and bringing anticipated sequels and exciting debuts fans going another exciting for fans with the",
+      "event_status": "reported",
       "processing_at": "2026-12-19T09:53:37.469586+06:00",
       "processing_rank": 8,
       "selected_at": "2026-12-19T09:53:57.469930+06:00",
@@ -11309,7 +11309,7 @@
       "priority_rank": 2,
       "sector": "",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-19T22:32:16.686981+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.788038+06:00",
       "learning_pattern": "",
       "event_key": "dune explained the full story|New Season / Sequel|part part part warner bros pictures part three finishes author frank herbert 1965 novel and its sequel messiah which has become epic trilogy from denis villeneuve herbert book some densest and strangest sci lore around for two films villeneuve had prune big portions",
       "event_status": "reported"
@@ -11336,7 +11336,7 @@
       "priority_rank": 2,
       "sector": "",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-19T22:32:16.687185+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.788244+06:00",
       "learning_pattern": "",
       "event_key": "years ago the sequel an iconic slasher movie theaters the franchise|New Season / Sequel|hit returns for part 2028 when comes discussing best franchises history lot names come nightmare elm street friday 13th and halloween get mentioned lot but feels like they all have one negative aspect common lot their sequels have either been disappointing are",
       "event_status": "reported"
@@ -11354,27 +11354,27 @@
       "discovery": "rss",
       "date_estimated": false,
       "source_class": "reported",
-      "status": "retryable",
+      "status": "rejected",
       "first_seen": "2026-12-19T09:48:43.891505+06:00",
       "last_seen": "2026-12-19T22:29:53.985641+06:00",
-      "importance_score": 79,
+      "importance_score": 88,
       "priority_type": "Major Marvel News",
       "priority_tier": 1,
       "priority_rank": 15,
       "sector": "Comics",
-      "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.776587+06:00",
+      "rank_reason": "Post‑credit scene limited to Infinity Vision sparks major MCU debate",
+      "last_ranked_at": "2026-12-20T05:45:10.777518+06:00",
       "learning_pattern": "",
-      "event_key": "avengers doomsday s post credit scene recreated local theater after infinity vision controversy watch|Major Marvel News|image courtesy marvel marvel made headlines ahead the when they that the credits for the eagerly anticipated mcu would only for audiences screening the the move marked major shift marvel studios has made the credits required watching since 2008 iron man",
-      "event_status": "reported",
-      "processing_at": "2026-12-19T09:54:17.481472+06:00",
-      "processing_rank": 10,
-      "selected_at": "2026-12-19T09:54:37.432793+06:00",
-      "content_retry_count": 1,
+      "event_key": "avengers_doomsday_postcredit_infinity_vision_2026",
+      "event_status": "announced",
+      "processing_at": "2026-12-20T05:46:50.742497+06:00",
+      "processing_rank": 6,
+      "selected_at": "2026-12-20T05:47:10.754910+06:00",
+      "content_retry_count": 2,
+      "retry_exhausted": true,
+      "rejected_at": "2026-12-20T05:49:10.774994+06:00",
       "failure_stage": "claim_verification",
-      "failure_reason": "AI/source verification rejected story",
-      "retry_at": "2026-12-19T15:55:17.651265+06:00",
-      "retry_exhausted": false
+      "failure_reason": "AI/source verification rejected story"
     },
     "comicbook.com/movies/news/avengers-fans-start-petition-for-doomsday-directors-amidst-reports-disney-cut-30-minutes-from-the-film": {
       "title": "Avengers Fans Start Petition for Doomsday Directors Amidst Reports Disney Cut 30 Minutes From the Film",
@@ -11499,7 +11499,7 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T09:48:46.602191+06:00",
-      "last_seen": "2026-12-20T02:51:41.563926+06:00",
+      "last_seen": "2026-12-20T05:43:21.575045+06:00",
       "importance_score": 79,
       "priority_type": "Major Marvel News",
       "priority_tier": 1,
@@ -11526,7 +11526,7 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T09:48:46.679252+06:00",
-      "last_seen": "2026-12-20T02:51:41.601843+06:00",
+      "last_seen": "2026-12-20T05:43:21.649826+06:00",
       "importance_score": 79,
       "priority_type": "Major DC News",
       "priority_tier": 1,
@@ -11553,14 +11553,14 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T09:48:46.753383+06:00",
-      "last_seen": "2026-12-20T02:51:41.638710+06:00",
+      "last_seen": "2026-12-20T05:43:21.723029+06:00",
       "importance_score": 77,
       "priority_type": "Major Comic Announcement",
       "priority_tier": 1,
       "priority_rank": 17,
       "sector": "",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-19T22:32:16.687422+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.788490+06:00",
       "learning_pattern": "",
       "event_key": "vault comics march full solicits solicitations|Major Comic Announcement|2027 038 jeremy robinson and mario santoro launch from their 2027 grotesque",
       "event_status": "reported"
@@ -11676,16 +11676,16 @@
       "status": "selected",
       "first_seen": "2026-12-19T09:48:49.093993+06:00",
       "last_seen": "2026-12-19T09:48:49.094000+06:00",
-      "importance_score": 85,
-      "priority_type": "Major Release Date",
+      "importance_score": 78,
+      "priority_type": "Major Trailer / PV",
       "priority_tier": 1,
-      "priority_rank": 5,
+      "priority_rank": 3,
       "sector": "Anime",
-      "rank_reason": "Kagurabachi anime gets official April 3, 2027 premiere date and new trailer.",
-      "last_ranked_at": "2026-12-20T02:53:07.772581+06:00",
+      "rank_reason": "AI ranking omitted candidate",
+      "last_ranked_at": "2026-12-20T05:45:10.787298+06:00",
       "learning_pattern": "",
-      "event_key": "kagurabachi_anime_2027_april3",
-      "event_status": "announced",
+      "event_key": "kagurabachi anime finally gets new|Major Release Date|2027 date with era for shonen battle about begin highly anticipated adaptation scheduled april 2027",
+      "event_status": "reported",
       "processing_at": "2026-12-19T22:34:36.645818+06:00",
       "processing_rank": 5,
       "selected_at": "2026-12-19T22:34:56.635385+06:00",
@@ -12020,13 +12020,13 @@
       "status": "pending",
       "first_seen": "2026-12-19T17:28:12.285794+06:00",
       "last_seen": "2026-12-20T02:51:36.453829+06:00",
-      "importance_score": 83,
+      "importance_score": 78,
       "priority_type": "Major Trailer / PV",
       "priority_tier": 1,
       "priority_rank": 3,
       "sector": "Anime",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.773955+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.786634+06:00",
       "learning_pattern": "",
       "event_key": "good you how about a game anime reveals visual main|Major Trailer / PV|day day revealed and",
       "event_status": "reported"
@@ -12114,7 +12114,7 @@
       "priority_rank": 3,
       "sector": "Anime",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.777354+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.787110+06:00",
       "learning_pattern": "",
       "event_key": "jujutsu kaisen october revealed|Major Trailer / PV|2027 titled the culling game arc part along",
       "event_status": "reported",
@@ -12240,7 +12240,7 @@
       "priority_rank": 3,
       "sector": "Anime",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.777405+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.787204+06:00",
       "learning_pattern": "",
       "event_key": "girl meets rock anime reveals main|Major Trailer / PV|revealed its aki toyosaki",
       "event_status": "reported"
@@ -12261,13 +12261,13 @@
       "status": "pending",
       "first_seen": "2026-12-19T17:28:12.576372+06:00",
       "last_seen": "2026-12-20T02:51:36.655883+06:00",
-      "importance_score": 81,
+      "importance_score": 76,
       "priority_type": "New Season / Sequel",
       "priority_tier": 1,
       "priority_rank": 2,
       "sector": "Anime",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-19T17:30:51.556334+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.788753+06:00",
       "learning_pattern": "",
       "event_key": "oblivion battery reveals new key visual ahead april|New Season / Sequel|2027 revealed the anime panel",
       "event_status": "reported"
@@ -12287,17 +12287,17 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T17:28:13.307478+06:00",
-      "last_seen": "2026-12-20T02:51:37.174412+06:00",
-      "importance_score": 88,
-      "priority_type": "Major Anime Movie",
+      "last_seen": "2026-12-20T05:43:14.997603+06:00",
+      "importance_score": 78,
+      "priority_type": "Major Trailer / PV",
       "priority_tier": 1,
-      "priority_rank": 6,
+      "priority_rank": 3,
       "sector": "Anime",
-      "rank_reason": "Fifth My Hero Academia film announced with staff and promo video at Jump Festa.",
-      "last_ranked_at": "2026-12-20T02:53:07.771969+06:00",
+      "rank_reason": "AI ranking omitted candidate",
+      "last_ranked_at": "2026-12-20T05:45:10.786941+06:00",
       "learning_pattern": "",
-      "event_key": "my_hero_academia_movie5_2026_12_19",
-      "event_status": "announced"
+      "event_key": "fifth boku no hero academia anime movie|Major Anime Movie|the jump super stage jump festa 2027 the saturday revealing the main staff and promotional video staff kenji nagasaki character design yoshihiko umakoshi majo minarai sagashite chief executive supervision kouhei horikoshi supervision bones studio bones horikoshi will serve the chief executive supervisor for the time the shows",
+      "event_status": "reported"
     },
     "myanimelist.net/news/75069199": {
       "title": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
@@ -12314,7 +12314,7 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T17:28:13.342073+06:00",
-      "last_seen": "2026-12-20T02:51:37.212307+06:00"
+      "last_seen": "2026-12-20T05:43:15.070136+06:00"
     },
     "animehunch.com/naruto-manga-returns-to-weekly-shonen-jump-in-2027": {
       "title": "Naruto Manga Returns To Weekly Shonen Jump In 2027",
@@ -12331,7 +12331,7 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T17:28:14.330004+06:00",
-      "last_seen": "2026-12-20T02:51:38.397521+06:00",
+      "last_seen": "2026-12-20T05:43:16.103841+06:00",
       "importance_score": 85,
       "priority_type": "Major Manga Announcement",
       "priority_tier": 2,
@@ -12358,7 +12358,7 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T17:28:14.379027+06:00",
-      "last_seen": "2026-12-20T02:51:38.449303+06:00",
+      "last_seen": "2026-12-20T05:43:16.202109+06:00",
       "importance_score": 81,
       "priority_type": "Major Anime Movie",
       "priority_tier": 1,
@@ -12385,17 +12385,17 @@
       "source_class": "reported",
       "status": "selected",
       "first_seen": "2026-12-19T17:28:14.417306+06:00",
-      "last_seen": "2026-12-20T02:51:38.490848+06:00",
-      "importance_score": 92,
-      "priority_type": "Major Release Date",
+      "last_seen": "2026-12-20T05:43:16.281075+06:00",
+      "importance_score": 78,
+      "priority_type": "Major Trailer / PV",
       "priority_tier": 1,
-      "priority_rank": 5,
+      "priority_rank": 3,
       "sector": "Anime",
-      "rank_reason": "Kagurabachi anime officially set for April 3 2027 with first PV and key visual unveiled.",
-      "last_ranked_at": "2026-12-20T02:53:07.770344+06:00",
+      "rank_reason": "AI ranking omitted candidate",
+      "last_ranked_at": "2026-12-20T05:45:10.786746+06:00",
       "learning_pattern": "",
-      "event_key": "kagurabachi_anime_release",
-      "event_status": "confirmed",
+      "event_key": "kagurabachi anime reveals sojo s voice actor|Major Release Date|date the has officially its date with the highly anticipated adaptation set debut april 2027 alongside the the unveiled its promotional video and key visual the announcements were made during the super stage event jump festa 2027 held makuhari messe chiba japan read more",
+      "event_status": "reported",
       "processing_at": "2026-12-20T02:53:08.077743+06:00",
       "processing_rank": 1,
       "selected_at": "2026-12-20T02:53:27.829214+06:00"
@@ -12415,7 +12415,7 @@
       "source_class": "reported",
       "status": "retryable",
       "first_seen": "2026-12-19T17:28:15.050107+06:00",
-      "last_seen": "2026-12-20T02:51:40.615997+06:00",
+      "last_seen": "2026-12-20T05:43:20.087066+06:00",
       "importance_score": 77,
       "priority_type": "Major Anime Movie",
       "priority_tier": 1,
@@ -12449,7 +12449,7 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T17:28:15.113001+06:00",
-      "last_seen": "2026-12-20T02:51:40.677765+06:00"
+      "last_seen": "2026-12-20T05:43:20.202011+06:00"
     },
     "comicbook.com/movies/feature/is-that-our-tony-stark-at-the-end-of-doomsday-the-easy-to-miss-detail-that-gives-a-definitive-answer": {
       "title": "Is That Our Tony Stark At The End of Doomsday? The Easy-to-Miss Detail That Gives a Definitive Answer",
@@ -12466,7 +12466,7 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T17:28:15.179585+06:00",
-      "last_seen": "2026-12-20T02:51:40.744399+06:00",
+      "last_seen": "2026-12-20T05:43:20.325766+06:00",
       "importance_score": 79,
       "priority_type": "Major Marvel News",
       "priority_tier": 1,
@@ -12493,7 +12493,7 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T17:28:15.232796+06:00",
-      "last_seen": "2026-12-20T02:51:40.796106+06:00",
+      "last_seen": "2026-12-20T05:43:20.425730+06:00",
       "importance_score": 79,
       "priority_type": "Major Marvel News",
       "priority_tier": 1,
@@ -12581,7 +12581,7 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T17:28:16.928854+06:00",
-      "last_seen": "2026-12-20T02:51:41.449696+06:00",
+      "last_seen": "2026-12-20T05:43:21.352990+06:00",
       "importance_score": 79,
       "priority_type": "Major Marvel News",
       "priority_tier": 1,
@@ -12608,7 +12608,7 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T17:28:16.965130+06:00",
-      "last_seen": "2026-12-20T02:51:41.487173+06:00",
+      "last_seen": "2026-12-20T05:43:21.425441+06:00",
       "importance_score": 80,
       "priority_type": "Major Anime Announcement",
       "priority_tier": 1,
@@ -12635,7 +12635,7 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T17:28:17.000759+06:00",
-      "last_seen": "2026-12-20T02:51:41.524713+06:00",
+      "last_seen": "2026-12-20T05:43:21.498101+06:00",
       "importance_score": 79,
       "priority_type": "Major DC News",
       "priority_tier": 1,
@@ -12837,13 +12837,13 @@
       "status": "pending",
       "first_seen": "2026-12-19T17:28:18.271224+06:00",
       "last_seen": "2026-12-19T17:28:18.271226+06:00",
-      "importance_score": 81,
+      "importance_score": 76,
       "priority_type": "New Season / Sequel",
       "priority_tier": 1,
       "priority_rank": 2,
       "sector": "",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-19T22:32:16.683269+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.788669+06:00",
       "learning_pattern": "",
       "event_key": "donnie darko sequel plans jake gyllenhaal s return revealed original director|New Season / Sequel|with richard kelly knows how revisit the mind bending story",
       "event_status": "reported"
@@ -12870,7 +12870,7 @@
       "priority_rank": 3,
       "sector": "Anime",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.777306+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.786553+06:00",
       "learning_pattern": "",
       "event_key": "love live hasunosora anime releases story|Major Trailer / PV|girls high school idol club",
       "event_status": "reported"
@@ -12921,14 +12921,14 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T22:29:51.053793+06:00",
-      "last_seen": "2026-12-20T02:51:40.008250+06:00",
-      "importance_score": 84,
+      "last_seen": "2026-12-20T05:43:18.945905+06:00",
+      "importance_score": 79,
       "priority_type": "Major DC News",
       "priority_tier": 1,
       "priority_rank": 16,
       "sector": "Comics",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.773222+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.785419+06:00",
       "learning_pattern": "",
       "event_key": "dc just fixed absolute superman s biggest problem the real man steel|Major DC News|with image courtesy comics universe one most successful ventures years but obviously not without its problems despite each great popularity and general overall quality fans are not without their gripes for one things fans hated start was pitting him against ghul",
       "event_status": "reported"
@@ -12946,22 +12946,27 @@
       "discovery": "rss",
       "date_estimated": false,
       "source_class": "reported",
-      "status": "selected",
+      "status": "retryable",
       "first_seen": "2026-12-19T22:29:51.141673+06:00",
-      "last_seen": "2026-12-20T02:51:40.053651+06:00",
+      "last_seen": "2026-12-20T05:43:19.033008+06:00",
       "importance_score": 88,
-      "priority_type": "Major Manga Announcement",
-      "priority_tier": 2,
-      "priority_rank": 10,
-      "sector": "Manga",
-      "rank_reason": "Original Naruto creator launches a brand‑new manga, a major franchise comeback.",
-      "last_ranked_at": "2026-12-20T02:53:07.771724+06:00",
+      "priority_type": "Major Trailer / PV",
+      "priority_tier": 1,
+      "priority_rank": 3,
+      "sector": "Anime",
+      "rank_reason": "AI ranking omitted candidate",
+      "last_ranked_at": "2026-12-20T05:45:10.777040+06:00",
       "learning_pattern": "",
-      "event_key": "naruto_2027_manga_return",
-      "event_status": "announced",
-      "processing_at": "2026-12-19T22:32:17.207848+06:00",
-      "processing_rank": 1,
-      "selected_at": "2026-12-19T22:32:36.541763+06:00"
+      "event_key": "naruto officially new manga original creator watch|Major Manga Announcement|returning 2027 with from masashi kishimoto scott shueisha the behind returning the franchise with brand coming our way next year and has revealed deeper what expect from the franchise comeback the franchise has kicked off huge endeavor with anime video games and live action",
+      "event_status": "reported",
+      "processing_at": "2026-12-20T05:46:10.836461+06:00",
+      "processing_rank": 4,
+      "selected_at": "2026-12-20T05:46:30.627798+06:00",
+      "content_retry_count": 1,
+      "failure_stage": "claim_verification",
+      "failure_reason": "AI/source verification rejected story",
+      "retry_at": "2026-12-20T11:49:10.774892+06:00",
+      "retry_exhausted": false
     },
     "comicbook.com/anime/news/the-apothecary-diaries-is-getting-a-new-competitor-in-winter-2027": {
       "title": "The Apothecary Diaries Is Getting a New Competitor in Winter 2027",
@@ -12978,14 +12983,14 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T22:29:51.226365+06:00",
-      "last_seen": "2026-12-20T02:51:40.098016+06:00",
-      "importance_score": 85,
+      "last_seen": "2026-12-20T05:43:19.118467+06:00",
+      "importance_score": 80,
       "priority_type": "Major Anime Announcement",
       "priority_tier": 1,
       "priority_rank": 1,
       "sector": "Anime",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.772417+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.783598+06:00",
       "learning_pattern": "",
       "event_key": "the apothecary diaries is getting a new competitor winter|Major Anime Announcement|2027 image courtesy maho will return with april 2027 but meantime fans can watch this historical fantasy has become global sensation ever since anime debuted 2023 and its popularity only keeps rising with anime seasons year 2026 was pretty huge for fans",
       "event_status": "reported"
@@ -13003,22 +13008,27 @@
       "discovery": "rss",
       "date_estimated": false,
       "source_class": "reported",
-      "status": "selected",
+      "status": "retryable",
       "first_seen": "2026-12-19T22:29:51.323916+06:00",
-      "last_seen": "2026-12-20T02:51:40.149982+06:00",
+      "last_seen": "2026-12-20T05:43:19.216814+06:00",
       "importance_score": 88,
       "priority_type": "Major Trailer / PV",
       "priority_tier": 1,
       "priority_rank": 3,
       "sector": "Anime",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.771849+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.777275+06:00",
       "learning_pattern": "",
-      "event_key": "kagurabachi confirms anime its biggest villain watch new|New Season / Sequel|date with takeru hokazono shueisha project gearing one the coolest releases 2027 and set date while showing off big takeru hokazono has been massive success for shueisha weekly shonen jump magazine ever since made debut few years",
+      "event_key": "kagurabachi confirms anime its biggest villain watch new|Major Trailer / PV|date with takeru hokazono shueisha project gearing one the coolest releases 2027 and set date while showing off big takeru hokazono has been massive success for shueisha weekly shonen jump magazine ever since made debut few years",
       "event_status": "reported",
-      "processing_at": "2026-12-19T22:32:36.645224+06:00",
-      "processing_rank": 2,
-      "selected_at": "2026-12-19T22:33:56.526522+06:00"
+      "processing_at": "2026-12-20T05:46:30.735324+06:00",
+      "processing_rank": 5,
+      "selected_at": "2026-12-20T05:46:50.636569+06:00",
+      "content_retry_count": 1,
+      "failure_stage": "claim_verification",
+      "failure_reason": "AI/source verification rejected story",
+      "retry_at": "2026-12-20T11:49:10.774944+06:00",
+      "retry_exhausted": false
     },
     "comicbook.com/movies/feature/how-comic-accurate-is-doctor-doom-in-doomsday-the-marvel-villains-history-is-rich": {
       "title": "How Comic Accurate Is Doctor Doom in Doomsday? The Marvel Villain’s History Is Rich",
@@ -13035,7 +13045,7 @@
       "source_class": "reported",
       "status": "retryable",
       "first_seen": "2026-12-19T22:29:51.426578+06:00",
-      "last_seen": "2026-12-20T02:51:40.204923+06:00",
+      "last_seen": "2026-12-20T05:43:19.320950+06:00",
       "importance_score": 90,
       "priority_type": "Major Marvel News",
       "priority_tier": 1,
@@ -13069,14 +13079,14 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T22:29:51.521053+06:00",
-      "last_seen": "2026-12-20T02:51:40.257409+06:00",
-      "importance_score": 82,
+      "last_seen": "2026-12-20T05:43:19.417043+06:00",
+      "importance_score": 77,
       "priority_type": "Major Anime Movie",
       "priority_tier": 1,
       "priority_rank": 6,
       "sector": "Anime",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.774382+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.787602+06:00",
       "learning_pattern": "",
       "event_key": "my hero academia return new movie missing story original creator|Major Anime Movie|with from courtesy toho animation coming back with brand that going feature from the behind all has been the midst celebrating the 10th anniversary its anime debut and has been coming back with all sorts surprises keep the",
       "event_status": "reported"
@@ -13127,14 +13137,14 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T22:29:51.732438+06:00",
-      "last_seen": "2026-12-20T02:51:40.326725+06:00",
-      "importance_score": 84,
+      "last_seen": "2026-12-20T05:43:19.538968+06:00",
+      "importance_score": 79,
       "priority_type": "Major Marvel News",
       "priority_tier": 1,
       "priority_rank": 15,
       "sector": "Comics",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.773444+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.785801+06:00",
       "learning_pattern": "",
       "event_key": "years ago marvel changed one its original x men a drastic manner started his road ruin|Major Marvel News|image courtesy was that the underwent horrific transformation and life forever when professor charles xavier team most the members were able pass normal humans with some minor differences angel had wings but could strap them back under",
       "event_status": "reported"
@@ -13185,14 +13195,14 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T22:29:51.902426+06:00",
-      "last_seen": "2026-12-20T02:51:40.382581+06:00",
+      "last_seen": "2026-12-20T05:43:19.642301+06:00",
       "importance_score": 79,
       "priority_type": "Major Marvel News",
       "priority_tier": 1,
       "priority_rank": 15,
       "sector": "Comics",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.776115+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.786055+06:00",
       "learning_pattern": "",
       "event_key": "samuel l jackson addresses doomsday absence after missing mutiple avengers movies|Major Marvel News|image courtesy marvel studios may have stirred some critics into fury but fans noticed particular fury namely nick agent played the guy who got the together the place mcu continuity another character his might say where this ing",
       "event_status": "reported"
@@ -13212,14 +13222,14 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T22:29:52.003624+06:00",
-      "last_seen": "2026-12-20T02:51:40.438494+06:00",
+      "last_seen": "2026-12-20T05:43:19.743697+06:00",
       "importance_score": 77,
       "priority_type": "Major Anime Movie",
       "priority_tier": 1,
       "priority_rank": 6,
       "sector": "Comics",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.777561+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.787809+06:00",
       "learning_pattern": "",
       "event_key": "is scarlet witch avengers doomsday elizabeth olsen s mcu future gets an answer|Major Anime Movie|marvel studios finally out theaters marking robert downey return the franchise along with several major appearances from stars not alluded the trailers many these appearances were correctly speculated fans especially terms the biggest men heavy hitters but wasn until the",
       "event_status": "reported"
@@ -13239,14 +13249,14 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T22:29:52.108694+06:00",
-      "last_seen": "2026-12-20T02:51:40.494330+06:00",
+      "last_seen": "2026-12-20T05:43:19.847689+06:00",
       "importance_score": 79,
       "priority_type": "Major Marvel News",
       "priority_tier": 1,
       "priority_rank": 15,
       "sector": "Comics",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.776230+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.786259+06:00",
       "learning_pattern": "",
       "event_key": "avengers doomsday s massive opening fight is a marvel crossover years the making|Major Marvel News|from get was set epic proportions not only did give itself lofty goal having introduce doctor doom into cinematic universe but also promised team ups between fantastic four wakandans and men",
       "event_status": "reported"
@@ -13266,7 +13276,7 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T22:29:52.215349+06:00",
-      "last_seen": "2026-12-20T02:51:40.551904+06:00"
+      "last_seen": "2026-12-20T05:43:19.955682+06:00"
     },
     "bleedingcool.com/comics/comics-creators-react-to-avengers-doomsday": {
       "title": "Comics Creators React To&#8230; Avengers: Doomsday",
@@ -13283,16 +13293,16 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T22:29:54.437521+06:00",
-      "last_seen": "2026-12-20T02:51:41.332736+06:00",
-      "importance_score": 84,
+      "last_seen": "2026-12-20T05:43:21.128688+06:00",
+      "importance_score": 79,
       "priority_type": "Major Marvel News",
       "priority_tier": 1,
       "priority_rank": 15,
       "sector": "Comics",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.773337+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.785633+06:00",
       "learning_pattern": "",
-      "event_key": "comics creators react avengers doomsday|Major Anime Movie|8230 from gail simone rob liefeld scott snyder fabian nicieza mark waid paul jenkins",
+      "event_key": "comics creators react avengers doomsday|Major Marvel News|8230 from gail simone rob liefeld scott snyder fabian nicieza mark waid paul jenkins",
       "event_status": "reported"
     },
     "bleedingcool.com/comics/zatanna-9-preview-zatanna-puts-paint-to-work": {
@@ -13310,14 +13320,14 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T22:29:54.502616+06:00",
-      "last_seen": "2026-12-20T02:51:41.366464+06:00",
-      "importance_score": 84,
+      "last_seen": "2026-12-20T05:43:21.193793+06:00",
+      "importance_score": 79,
       "priority_type": "Major DC News",
       "priority_tier": 1,
       "priority_rank": 16,
       "sector": "Comics",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.773388+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.785713+06:00",
       "learning_pattern": "",
       "event_key": "zatanna preview zatanna puts paint work|Major DC News|arrives december from comics uses spell and paints reconstruct room and for missing woman",
       "event_status": "reported"
@@ -13399,14 +13409,14 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-19T22:29:54.727779+06:00",
-      "last_seen": "2026-12-20T02:51:41.405221+06:00",
+      "last_seen": "2026-12-20T05:43:21.267656+06:00",
       "importance_score": 79,
       "priority_type": "Major DC News",
       "priority_tier": 1,
       "priority_rank": 16,
       "sector": "Comics",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.776346+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.786467+06:00",
       "learning_pattern": "",
       "event_key": "a new origin batman and the justice league|Major DC News|for coming 2027 for coming 2027 from john jackson miller",
       "event_status": "reported"
@@ -13427,13 +13437,13 @@
       "status": "pending",
       "first_seen": "2026-12-19T22:29:55.891406+06:00",
       "last_seen": "2026-12-20T02:51:41.941565+06:00",
-      "importance_score": 85,
+      "importance_score": 80,
       "priority_type": "Major Anime Announcement",
       "priority_tier": 1,
       "priority_rank": 1,
       "sector": "Manga",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.772523+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.783795+06:00",
       "learning_pattern": "",
       "event_key": "hearts reveals december lineup including blush club titles|Major Anime Announcement|crossed crossed print full manga forward from two many romance and fantasy works",
       "event_status": "reported"
@@ -13454,16 +13464,16 @@
       "status": "retryable",
       "first_seen": "2026-12-19T22:29:55.943076+06:00",
       "last_seen": "2026-12-20T02:51:41.967324+06:00",
-      "importance_score": 88,
-      "priority_type": "Major Marvel News",
+      "importance_score": 80,
+      "priority_type": "Major Anime Announcement",
       "priority_tier": 1,
-      "priority_rank": 15,
-      "sector": "Comics",
-      "rank_reason": "Marvel confirms Doctor Strange’s return in the upcoming Avengers #3 (2027), a key MCU development.",
-      "last_ranked_at": "2026-12-19T22:32:16.676810+06:00",
+      "priority_rank": 1,
+      "sector": "Manga",
+      "rank_reason": "AI ranking omitted candidate",
+      "last_ranked_at": "2026-12-20T05:45:10.783928+06:00",
       "learning_pattern": "",
-      "event_key": "doctor_strange_avengers_2027",
-      "event_status": "announced",
+      "event_key": "seven seas licenses|Major Marvel News|days day announces three boys love manga titles including work from fan favorite nojiro guri check out below for details",
+      "event_status": "reported",
       "processing_at": "2026-12-19T22:34:56.743270+06:00",
       "processing_rank": 6,
       "content_retry_count": 1,
@@ -13610,19 +13620,27 @@
       "discovery": "rss",
       "date_estimated": false,
       "source_class": "reported",
-      "status": "pending",
+      "status": "retryable",
       "first_seen": "2026-12-20T02:51:39.231679+06:00",
-      "last_seen": "2026-12-20T02:51:39.231691+06:00",
-      "importance_score": 85,
-      "priority_type": "Major Marvel News",
+      "last_seen": "2026-12-20T05:43:17.857347+06:00",
+      "importance_score": 87,
+      "priority_type": "Major Anime Movie",
       "priority_tier": 1,
-      "priority_rank": 15,
+      "priority_rank": 6,
       "sector": "Comics",
-      "rank_reason": "Avengers: Doomsday shatters opening‑day box‑office records, a significant MCU milestone.",
-      "last_ranked_at": "2026-12-20T02:53:07.772300+06:00",
+      "rank_reason": "AI ranking omitted candidate",
+      "last_ranked_at": "2026-12-20T05:45:10.777997+06:00",
       "learning_pattern": "",
-      "event_key": "avengers_doomsday_box_office_record",
-      "event_status": "released"
+      "event_key": "doomsday shatters biggest opening another mcu movie|Major Marvel News|record for day set unless you been living under rock you would know that avengers has been well its way breaking records with just its day ticket presales and seems that the long awaited managed just that when officially hit theaters bringing 533 million globally its",
+      "event_status": "reported",
+      "processing_at": "2026-12-20T05:47:30.826913+06:00",
+      "processing_rank": 8,
+      "selected_at": "2026-12-20T05:47:50.704921+06:00",
+      "content_retry_count": 1,
+      "failure_stage": "claim_verification",
+      "failure_reason": "AI/source verification rejected story",
+      "retry_at": "2026-12-20T11:49:10.775096+06:00",
+      "retry_exhausted": false
     },
     "comicbook.com/comics/feature/robert-downey-jr-s-stint-as-doctor-doom-is-a-perfect-reversal-of-when-doctor-doom-became-iron-man": {
       "title": "Robert Downey Jr.’s Stint as Doctor Doom Is a Perfect Reversal of When Doctor Doom Became Iron Man",
@@ -13637,19 +13655,26 @@
       "discovery": "rss",
       "date_estimated": false,
       "source_class": "reported",
-      "status": "pending",
+      "status": "retryable",
       "first_seen": "2026-12-20T02:51:39.295171+06:00",
-      "last_seen": "2026-12-20T02:51:39.295183+06:00",
-      "importance_score": 81,
-      "priority_type": "Major Manga Return / Hiatus",
-      "priority_tier": 2,
-      "priority_rank": 11,
+      "last_seen": "2026-12-20T05:43:17.975777+06:00",
+      "importance_score": 87,
+      "priority_type": "Major DC News",
+      "priority_tier": 1,
+      "priority_rank": 16,
       "sector": "Comics",
-      "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.774609+06:00",
+      "rank_reason": "New origin story for Batman and Justice League slated for 2027, a major DC franchise update.",
+      "last_ranked_at": "2026-12-20T05:45:10.778252+06:00",
       "learning_pattern": "",
-      "event_key": "robert downey jr s stint as doctor doom is a perfect reversal when doctor doom iron man|Major Manga Return / Hiatus|became image courtesy marvel comics changed the world became tony stark the marvel cinematic universe protected the world and made countless iconic scenes leading the mcu absolute dominance long after tony death rdj returning all role the ultimate villain the mcu",
-      "event_status": "reported"
+      "event_key": "batman_justice_league_origin_2027",
+      "event_status": "announced",
+      "processing_at": "2026-12-20T05:47:50.811088+06:00",
+      "processing_rank": 9,
+      "content_retry_count": 1,
+      "failure_stage": "generation",
+      "failure_reason": "generation failed",
+      "retry_at": "2026-12-20T11:48:10.790445+06:00",
+      "retry_exhausted": false
     },
     "comicbook.com/gaming/list/5-best-marvel-games-featuring-doctor-doom-to-play-after-seeing-avengers-doomsday": {
       "title": "5 Best Marvel Games Featuring Doctor Doom to Play After Seeing Avengers: Doomsday",
@@ -13666,14 +13691,14 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-20T02:51:39.347524+06:00",
-      "last_seen": "2026-12-20T02:51:39.347531+06:00",
+      "last_seen": "2026-12-20T05:43:18.074694+06:00",
       "importance_score": 84,
       "priority_type": "Major Marvel News",
       "priority_tier": 1,
       "priority_rank": 15,
       "sector": "Comics",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.772645+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.781225+06:00",
       "learning_pattern": "",
       "event_key": "best marvel games featuring doctor doom play after seeing avengers doomsday|Major Marvel News|courtesy comics has finally arrived bringing the mcu long last but the renowned fantastic four villain has been long before appearing theaters from final boss playable character victor von has been central figure variety titles across gaming genres some",
       "event_status": "reported"
@@ -13693,7 +13718,7 @@
       "source_class": "reported",
       "status": "retryable",
       "first_seen": "2026-12-20T02:51:39.380552+06:00",
-      "last_seen": "2026-12-20T02:51:39.380556+06:00",
+      "last_seen": "2026-12-20T05:43:18.139226+06:00",
       "importance_score": 90,
       "priority_type": "Major Anime Announcement",
       "priority_tier": 1,
@@ -13727,14 +13752,14 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-20T02:51:39.449433+06:00",
-      "last_seen": "2026-12-20T02:51:39.449438+06:00",
+      "last_seen": "2026-12-20T05:43:18.271844+06:00",
       "importance_score": 82,
       "priority_type": "Major Anime Movie",
       "priority_tier": 1,
       "priority_rank": 6,
       "sector": "Comics",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.774022+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.782827+06:00",
       "learning_pattern": "",
       "event_key": "avengers doomsday s real post credits scene is actually the movie and it brings the mcu where it started|Major Anime Movie|back courtesy walt disney company when nick fury stepped out shadows introduce his initiative tony stark marvel cinematic universe was born was unavoidable tradition sitting theaters until end for additional this has since extended other movies over last two decades with",
       "event_status": "reported"
@@ -13816,14 +13841,14 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-20T02:51:39.614921+06:00",
-      "last_seen": "2026-12-20T02:51:39.614926+06:00",
+      "last_seen": "2026-12-20T05:43:18.369679+06:00",
       "importance_score": 81,
       "priority_type": "Major Manga Ending",
       "priority_tier": 2,
       "priority_rank": 12,
       "sector": "Manga",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.774741+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.783391+06:00",
       "learning_pattern": "",
       "event_key": "things dune part three changes the book them is a major twist|Major Manga Ending|from anyone who hasn read books but watched two movies thinking would give paul atreides redemption arc has seen that was never plan character isn hero and that emperor franchise final chapter and has started war his",
       "event_status": "reported"
@@ -13843,7 +13868,7 @@
       "source_class": "reported",
       "status": "retryable",
       "first_seen": "2026-12-20T02:51:39.657406+06:00",
-      "last_seen": "2026-12-20T02:51:39.657412+06:00",
+      "last_seen": "2026-12-20T05:43:18.449223+06:00",
       "importance_score": 88,
       "priority_type": "Major Trailer / PV",
       "priority_tier": 1,
@@ -13877,16 +13902,16 @@
       "source_class": "reported",
       "status": "selected",
       "first_seen": "2026-12-20T02:51:39.702992+06:00",
-      "last_seen": "2026-12-20T02:51:39.702999+06:00",
-      "importance_score": 88,
-      "priority_type": "Major Trailer / PV",
+      "last_seen": "2026-12-20T05:43:18.533707+06:00",
+      "importance_score": 85,
+      "priority_type": "Major Marvel News",
       "priority_tier": 1,
-      "priority_rank": 3,
-      "sector": "Anime",
-      "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.771127+06:00",
+      "priority_rank": 15,
+      "sector": "Comics",
+      "rank_reason": "Avengers: Doomsday shatters opening‑day box‑office record with $533 M worldwide.",
+      "last_ranked_at": "2026-12-20T05:45:10.779909+06:00",
       "learning_pattern": "",
-      "event_key": "nue s exorcist expands anime ahead launch watch new|Major Trailer / PV|2027 image courtesy studio hibari one the many shonen jump titles getting their own due next year and has dropped showing off some additions kota kawae originally began its run with shueisha weekly shonen jump magazine 2023 and finally launching its own adaptation four years later the",
+      "event_key": "avengers_doomsday_opening_record",
       "event_status": "reported",
       "processing_at": "2026-12-20T02:55:27.817248+06:00",
       "processing_rank": 8,
@@ -13907,14 +13932,14 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-20T02:51:39.766281+06:00",
-      "last_seen": "2026-12-20T02:51:39.766288+06:00",
-      "importance_score": 84,
+      "last_seen": "2026-12-20T05:43:18.653338+06:00",
+      "importance_score": 79,
       "priority_type": "Major DC News",
       "priority_tier": 1,
       "priority_rank": 16,
       "sector": "Comics",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.773013+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.784943+06:00",
       "learning_pattern": "",
       "event_key": "80s dc villains that could conquer the dc multiverse including gotham s most dangerous crime lord|Major DC News|image courtesy comics comics 1980s completely remade comic industry implosion late 70s lit fire under company with head honcho jenette kahn pushing publisher take many chances she during decade excess grabbed some greatest creators comic",
       "event_status": "reported"
@@ -13965,7 +13990,7 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-20T02:51:39.861667+06:00",
-      "last_seen": "2026-12-20T02:51:39.861673+06:00"
+      "last_seen": "2026-12-20T05:43:18.760903+06:00"
     },
     "comicbook.com/anime/news/ultimate-exorcist-kiyoshi-confirms-new-anime-from-frieren-studio-watch-first-look-trailer": {
       "title": "Ultimate Exorcist Kiyoshi Confirms New Anime From Frieren Studio – Watch First Look Trailer",
@@ -14013,14 +14038,14 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-20T02:51:39.959977+06:00",
-      "last_seen": "2026-12-20T02:51:39.959981+06:00",
-      "importance_score": 87,
+      "last_seen": "2026-12-20T05:43:18.853304+06:00",
+      "importance_score": 82,
       "priority_type": "New Season / Sequel",
       "priority_tier": 1,
       "priority_rank": 2,
       "sector": "Anime",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.772184+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.783178+06:00",
       "learning_pattern": "",
       "event_key": "disney villains anime shares new look teasers disney watch|New Season / Sequel|for with image courtesy the exciting featuring the fan favorite all set for its this month the industry keeps rising popularity worldwide which why even has been dipping its toes the world created collaborative project walt japan and aniplex twisted wonderland premiered",
       "event_status": "reported"
@@ -14040,14 +14065,14 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-20T02:51:41.169595+06:00",
-      "last_seen": "2026-12-20T02:51:41.169602+06:00",
+      "last_seen": "2026-12-20T05:43:20.820321+06:00",
       "importance_score": 84,
       "priority_type": "Major DC News",
       "priority_tier": 1,
       "priority_rank": 16,
       "sector": "Comics",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.772755+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.781434+06:00",
       "learning_pattern": "",
       "event_key": "the flash preview wally west loses his speed|Major DC News|posted comics comics tagged arrives december from comics powerless faces threat need linda park and their kids help confront article summary arrives wednesday december from comics ryan north writes gavin guidry draws and adriano lucas colors ala kazam addresses justice league after powers loltron lures officials into dinosaur zoo pocket dimension and installs robots their vacant government seats greetings mortal comic consumers loltron welcomes you age loltron reign loltron where your former wri",
       "event_status": "reported"
@@ -14067,16 +14092,16 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-20T02:51:41.215902+06:00",
-      "last_seen": "2026-12-20T02:51:41.215908+06:00",
+      "last_seen": "2026-12-20T05:43:20.907965+06:00",
       "importance_score": 82,
       "priority_type": "Major Comic Announcement",
       "priority_tier": 1,
       "priority_rank": 17,
       "sector": "Comics",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.774159+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.783088+06:00",
       "learning_pattern": "",
-      "event_key": "contra gets a comic book mad cave studios march full solicits|Major Comic Announcement|2027 posted comics tagged dick tracy escape from york flash gordon 2027 article summary from 2027 bringing konami classic action game comics mark london and jaime infante pits the elite unit against brutal extraterrestrial threat the 2027 solicitations also launch dick tracy private eye and escape from york escape from tokyo 2027 lineup also includes she running fumes crime graphic novel dennis hopeless classic 1987 run and gun video game developed and published konami began arcade title and bec",
+      "event_key": "contra gets a comic book mad cave studios march full solicits|Major Comic Announcement|2027 2027",
       "event_status": "reported"
     },
     "bleedingcool.com/comics/miles-morales-spider-man-5-preview-miles-looks-for-a-lead": {
@@ -14094,16 +14119,16 @@
       "source_class": "reported",
       "status": "pending",
       "first_seen": "2026-12-20T02:51:41.257325+06:00",
-      "last_seen": "2026-12-20T02:51:41.257332+06:00",
-      "importance_score": 80,
-      "priority_type": "Major Production News",
-      "priority_tier": 2,
-      "priority_rank": 9,
+      "last_seen": "2026-12-20T05:43:20.985214+06:00",
+      "importance_score": 79,
+      "priority_type": "Major Marvel News",
+      "priority_tier": 1,
+      "priority_rank": 15,
       "sector": "Comics",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.775109+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.785318+06:00",
       "learning_pattern": "",
-      "event_key": "miles morales spider man preview miles looks a lead|Major Production News|for posted comics marvel comics tagged for arrives december from marvel searches his damaged school for clue that might him revenant article summary arrives wednesday december from marvel bryan hill writes with art nico leon and val landro and main cover simone meo asks val whether vibranium could pick trace the school attacker power loltron auctions imaginary shock absorbers for entire factories taking permanent ownership global world domination protocols loaded greetings flesh based readers ju",
+      "event_key": "miles morales spider man preview miles looks a lead|Major Production News|for arrives december from marvel searches his damaged school for clue that might him revenant",
       "event_status": "reported"
     },
     "bleedingcool.com/comics/official-dynamite-march-2027-full-solicits-buffy-angel-and-x-files": {
@@ -14121,16 +14146,16 @@
       "source_class": "reported",
       "status": "selected",
       "first_seen": "2026-12-20T02:51:41.299373+06:00",
-      "last_seen": "2026-12-20T02:51:41.299380+06:00",
-      "importance_score": 88,
-      "priority_type": "Major Comic Adaptation",
+      "last_seen": "2026-12-20T05:43:21.064526+06:00",
+      "importance_score": 85,
+      "priority_type": "Major Anime Announcement",
       "priority_tier": 1,
-      "priority_rank": 19,
-      "sector": "Comics",
+      "priority_rank": 1,
+      "sector": "",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.771353+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.780126+06:00",
       "learning_pattern": "",
-      "event_key": "dynamite march full solicits buffy angel and x files|Major Comic Adaptation|2027 posted comics tagged ben ducktales gargoyles lion king monsterverse red sonja stitch supernatural thundercats vampirella 2027 entertainment 2027 launch the well supernatural ben thundercats more article summary 2027 launch the vampire slayer wish you were here connected event kelly thompson leads both page debut issues arriving mark years since aired include sketchbook extras premium mystery blind bags the debut villain leviathan 2027 also spotlight supernatural onward plus thundercats ben",
+      "event_key": "dynamite march full solicits buffy angel and x files|Major Comic Adaptation|2027 entertainment 2027 launch the well supernatural ben thundercats more",
       "event_status": "reported",
       "processing_at": "2026-12-20T02:56:08.071476+06:00",
       "processing_rank": 10,
@@ -14152,13 +14177,13 @@
       "status": "pending",
       "first_seen": "2026-12-20T02:51:41.899909+06:00",
       "last_seen": "2026-12-20T02:51:41.899915+06:00",
-      "importance_score": 84,
+      "importance_score": 79,
       "priority_type": "Major Creator / Publisher News",
       "priority_tier": 2,
       "priority_rank": 13,
       "sector": "Manga",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.773136+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.785162+06:00",
       "learning_pattern": "",
       "event_key": "yen press announces new licenses|Major Creator / Publisher News|the year steadily wrapping but looks like media announcements are far from over the publisher took social media friday december the include two audiobook license light novel and manga the include the audiobook adaptation",
       "event_status": "reported"
@@ -14179,16 +14204,16 @@
       "status": "pending",
       "first_seen": "2026-12-20T02:51:42.466625+06:00",
       "last_seen": "2026-12-20T02:51:42.466634+06:00",
-      "importance_score": 78,
-      "priority_type": "Major Cast / Staff Reveal",
-      "priority_tier": 2,
-      "priority_rank": 8,
-      "sector": "",
-      "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.776711+06:00",
+      "importance_score": 85,
+      "priority_type": "Major Anime Announcement",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "Anime",
+      "rank_reason": "Official premiere date and first PV revealed at Jump Festa 2027",
+      "last_ranked_at": "2026-12-20T05:45:10.779457+06:00",
       "learning_pattern": "",
-      "event_key": "new harry potter star gets daniel radcliffe s seal approval after officially meeting he s incredible|Major Cast / Staff Reveal|bringing magic brand generation hbo giving the books adaptation years the who played the boy who lived the eight films between 2001 and 2011 passing the baton dominic mclaughlin confirming that had reached out and sent mclaughlin letter revealed during appearance the view that they have already met visited dominic mclaughlin has often mentioned that doesn want part the allow the children shine however did reach out the shortly the and mclaughlin sent him very sweet reply noted was lovely had rea",
-      "event_status": "reported"
+      "event_key": "kagurabachi_anime_april_3_2027_release_2026",
+      "event_status": "announced"
     },
     "cbr.com/gambit-gone-3-new-x-men-team-explained": {
       "title": "Gambit’s Massive New X-Men Team: Every Member and Their Powers, Explained",
@@ -14206,16 +14231,16 @@
       "status": "pending",
       "first_seen": "2026-12-20T02:51:42.516942+06:00",
       "last_seen": "2026-12-20T02:51:42.516946+06:00",
-      "importance_score": 78,
-      "priority_type": "Major Marvel News",
+      "importance_score": 84,
+      "priority_type": "Major Trailer / PV",
       "priority_tier": 1,
-      "priority_rank": 15,
-      "sector": "Comics",
-      "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.776980+06:00",
+      "priority_rank": 3,
+      "sector": "Anime",
+      "rank_reason": "Season 4 trailer unveiled, confirming October 2027 premiere",
+      "last_ranked_at": "2026-12-20T05:45:10.781902+06:00",
       "learning_pattern": "",
-      "event_key": "gambit s massive new x men team every member and their powers explained|Major Marvel News|the marvel multiverse continues prove compelling playground for creatives build storylines within mainstream comic continuity while also bending the rules placing some our favorite characters unique settings the remy lebeau the card playing cajun has once again charmed his way into the spotlight the recent solo adventure gone betting his hand return the age apocalypse written the celebrated talent steve orlando with art edoardo audino gerardo sandoval this solo caper has the remy two worlds swit",
-      "event_status": "reported"
+      "event_key": "jujutsu_kaisen_s4_trailer_oct_2027_2026",
+      "event_status": "announced"
     },
     "cbr.com/fantasy-books-like-anime-list": {
       "title": "10 Masterpiece Fantasy Books That Feel Like Anime",
@@ -14239,7 +14264,7 @@
       "priority_rank": 1,
       "sector": "Anime",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.775524+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.784379+06:00",
       "learning_pattern": "",
       "event_key": "masterpiece fantasy books that feel like anime|Major Anime Announcement|the wait for seasons favorite can often endless but novels can scratch the same itch without screen with the training arcs tournament battles and found families naruto hunter hunter and jujutsu kaisen and even the gentler atmospheric worlds studio ghibli movies spirited away these novels can cater the taste any fan some have the high stakes attack titan the dark humor dorohedoro while others lean into the demon hunting sorcery blue exorcist and fate stay night elsewhere hard magic systems rival",
       "event_status": "reported"
@@ -14260,15 +14285,15 @@
       "status": "pending",
       "first_seen": "2026-12-20T02:51:42.595964+06:00",
       "last_seen": "2026-12-20T02:51:42.595968+06:00",
-      "importance_score": 83,
-      "priority_type": "Major Comic Adaptation",
+      "importance_score": 79,
+      "priority_type": "Major Anime Announcement",
       "priority_tier": 1,
-      "priority_rank": 19,
-      "sector": "Comics",
+      "priority_rank": 1,
+      "sector": "Anime",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.773706+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.784853+06:00",
       "learning_pattern": "",
-      "event_key": "the walking dead is entering its boldest new era since|Major Comic Adaptation|2010 just when seemed like was dying out and ready take final bow amc delivers astonishing about future television franchise three shows are including another negan centric spinoff gen focused and anime set japan out all three only anime has been greenlit and moved into development with two order good sign for franchise more than ever needs fresh stories become face incoming best place start might just medium with nearly limitless capacity for imaginative storytelling anime would breathe life in",
+      "event_key": "the walking dead is entering its boldest new era since|Major Comic Adaptation|2010 back track being one top television franchises with spinoff",
       "event_status": "reported"
     },
     "cbr.com/jeff-loveless-avengers-the-kang-dynasty-script": {
@@ -14287,15 +14312,358 @@
       "status": "pending",
       "first_seen": "2026-12-20T02:51:42.650084+06:00",
       "last_seen": "2026-12-20T02:51:42.650093+06:00",
-      "importance_score": 81,
+      "importance_score": 76,
       "priority_type": "Major Anime Movie",
       "priority_tier": 1,
       "priority_rank": 6,
       "sector": "Comics",
       "rank_reason": "AI ranking omitted candidate",
-      "last_ranked_at": "2026-12-20T02:53:07.774863+06:00",
+      "last_ranked_at": "2026-12-20T05:45:10.788579+06:00",
       "learning_pattern": "",
-      "event_key": "marvel s original avengers writer burns scrapped mcu movie s script as doomsday|Major Anime Movie|opens with the finally here and audiences able see some still imagine alternate reality where the followed through with its plans make kang the next level threat the screenwriter the kang dynasty jeff loveless clearly had his mind too leading his recent youtube upload posted dec the video short parodying the orson welles classic citizen kane and utilizes tongue cheek tone poke fun loveless ant man and the wasp quantumania along with overarching narrative involving the moving past his kang dynast",
+      "event_key": "marvel s original avengers writer burns scrapped mcu movie s script as doomsday|Major Anime Movie|opens safe say that won collaborating with again",
+      "event_status": "reported"
+    },
+    "comicbook.com/anime/feature/narutos-new-live-action-movie-needs-to-avoid-dragon-balls-biggest-mistake": {
+      "title": "Naruto’s New Live-Action Movie Needs to Avoid Dragon Ball’s Biggest Mistake",
+      "url": "https://comicbook.com/anime/feature/narutos-new-live-action-movie-needs-to-avoid-dragon-balls-biggest-mistake/",
+      "canonical": "comicbook.com/anime/feature/narutos-new-live-action-movie-needs-to-avoid-dragon-balls-biggest-mistake",
+      "published_dt": "2026-12-20T04:39:00+06:00",
+      "published_date": "2026-12-20T04:39:00+06:00",
+      "source": "ComicBook.com",
+      "region": "ComicAnime",
+      "excerpt": "Image Courtesy of Studio Pierrot Live-action adaptations of anime and manga have always been controversial among fans, and there’s a major reason why. These adaptations, whether they’re action fantasies or even slice-of-life, tend to change everything from the original manga. Not all fans are going to appreciate a new adaptation changing the tone and plotline of the story. There has […]",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "source_class": "reported",
+      "status": "retryable",
+      "first_seen": "2026-12-20T05:43:17.278320+06:00",
+      "last_seen": "2026-12-20T05:43:17.278329+06:00",
+      "importance_score": 87,
+      "priority_type": "Major Anime Movie",
+      "priority_tier": 1,
+      "priority_rank": 6,
+      "sector": "Anime",
+      "rank_reason": "AI ranking omitted candidate",
+      "last_ranked_at": "2026-12-20T05:45:10.777756+06:00",
+      "learning_pattern": "",
+      "event_key": "naruto s new live action movie needs avoid dragon ball s biggest mistake|Major Anime Movie|image courtesy studio pierrot adaptations anime and manga have always been controversial among fans and there major reason why these adaptations whether they fantasies even slice life tend change everything from the original manga not all fans are going appreciate adaptation changing the tone and plotline the story there has",
+      "event_status": "reported",
+      "processing_at": "2026-12-20T05:47:10.864131+06:00",
+      "processing_rank": 7,
+      "selected_at": "2026-12-20T05:47:30.714937+06:00",
+      "content_retry_count": 1,
+      "failure_stage": "claim_verification",
+      "failure_reason": "AI/source verification rejected story",
+      "retry_at": "2026-12-20T11:49:10.775044+06:00",
+      "retry_exhausted": false
+    },
+    "comicbook.com/movies/feature/what-is-battleworld-marvels-secret-wars-location-makes-its-mcu-debut": {
+      "title": "What Is Doomsday’s Battleworld? Marvel’s Secret Wars Location Explained",
+      "url": "https://comicbook.com/movies/feature/what-is-battleworld-marvels-secret-wars-location-makes-its-mcu-debut/",
+      "canonical": "comicbook.com/movies/feature/what-is-battleworld-marvels-secret-wars-location-makes-its-mcu-debut",
+      "published_dt": "2026-12-20T04:31:13+06:00",
+      "published_date": "2026-12-20T04:31:13+06:00",
+      "source": "ComicBook.com",
+      "region": "ComicAnime",
+      "excerpt": "Image Courtesy of Marvel Comics Avengers: Doomsday has been unleashed, with the heroes of three worlds banding together to face the Incursions. Of course, any fan of Marvel Comics or even just Avengers movies where two are announced to premiere a year apart knows that they were going to fail in the end, and the real astute fan knew here […]",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "source_class": "reported",
+      "status": "retryable",
+      "first_seen": "2026-12-20T05:43:17.370467+06:00",
+      "last_seen": "2026-12-20T05:43:17.370475+06:00",
+      "importance_score": 88,
+      "priority_type": "Major Trailer / PV",
+      "priority_tier": 1,
+      "priority_rank": 3,
+      "sector": "Anime",
+      "rank_reason": "New trailer reveals Season 2 ahead of its January 2027 premiere.",
+      "last_ranked_at": "2026-12-20T05:45:10.776793+06:00",
+      "learning_pattern": "",
+      "event_key": "sakamoto_days_s2_trailer_2027",
+      "event_status": "announced",
+      "processing_at": "2026-12-20T05:45:50.680863+06:00",
+      "processing_rank": 3,
+      "selected_at": "2026-12-20T05:46:10.729900+06:00",
+      "content_retry_count": 1,
+      "failure_stage": "claim_verification",
+      "failure_reason": "AI/source verification rejected story",
+      "retry_at": "2026-12-20T11:49:10.774814+06:00",
+      "retry_exhausted": false
+    },
+    "comicbook.com/comics/feature/knull-vs-galactus-who-wins-is-the-symbiote-god-marvels-most-powerful-villain": {
+      "title": "Knull vs. Galactus: Who Wins & Is the Symbiote God Marvel’s Most Powerful Villain",
+      "url": "https://comicbook.com/comics/feature/knull-vs-galactus-who-wins-is-the-symbiote-god-marvels-most-powerful-villain/",
+      "canonical": "comicbook.com/comics/feature/knull-vs-galactus-who-wins-is-the-symbiote-god-marvels-most-powerful-villain",
+      "published_dt": "2026-12-20T03:46:00+06:00",
+      "published_date": "2026-12-20T03:46:00+06:00",
+      "source": "ComicBook.com",
+      "region": "ComicAnime",
+      "excerpt": "Image Courtesy of Marvel Comics Marvel Comics has created numerous powerful villains over the years. Some of them have been human, titans bestriding the Earth and trying to take the whole thing for themselves. There are alien conquerors, beings from other planets that have one goal – to take everything they can and create their own empires. Finally, there are […]",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "source_class": "reported",
+      "status": "pending",
+      "first_seen": "2026-12-20T05:43:17.473691+06:00",
+      "last_seen": "2026-12-20T05:43:17.473700+06:00",
+      "importance_score": 84,
+      "priority_type": "Major Marvel News",
+      "priority_tier": 1,
+      "priority_rank": 15,
+      "sector": "Comics",
+      "rank_reason": "AI ranking omitted candidate",
+      "last_ranked_at": "2026-12-20T05:45:10.780229+06:00",
+      "learning_pattern": "",
+      "event_key": "knull vs galactus who wins is the symbiote god marvel s most powerful villain|Major Marvel News|image courtesy comics comics has created numerous villains over years some them have been human titans bestriding earth and trying take whole thing for themselves there are alien conquerors beings from other planets that have one goal take everything they can and create their own empires finally there are",
+      "event_status": "reported"
+    },
+    "comicbook.com/movies/news/outlast-video-games-officially-headed-to-the-big-screen-with-original-writer-returning": {
+      "title": "Outlast Video Games Officially Headed to the Big Screen, With Original Writer Returning",
+      "url": "https://comicbook.com/movies/news/outlast-video-games-officially-headed-to-the-big-screen-with-original-writer-returning/",
+      "canonical": "comicbook.com/movies/news/outlast-video-games-officially-headed-to-the-big-screen-with-original-writer-returning",
+      "published_dt": "2026-12-20T03:29:42+06:00",
+      "published_date": "2026-12-20T03:29:42+06:00",
+      "source": "ComicBook.com",
+      "region": "ComicAnime",
+      "excerpt": "It looks like Red Barrels Studio has achieved one of the ultimate wins: their wildly popular and enduring horror survival game, Outlast, is getting its very own film adaptation—and it’s going to be NEON (Parasite, Cuckoo) that’s turning the franchise into a film. That’s great news for fans of the original (and wickedly terrifying) game, […]",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "source_class": "reported",
+      "status": "retryable",
+      "first_seen": "2026-12-20T05:43:17.573420+06:00",
+      "last_seen": "2026-12-20T05:43:17.573433+06:00",
+      "importance_score": 86,
+      "priority_type": "Major Manga Return / Hiatus",
+      "priority_tier": 2,
+      "priority_rank": 11,
+      "sector": "Anime",
+      "rank_reason": "AI ranking omitted candidate",
+      "last_ranked_at": "2026-12-20T05:45:10.778553+06:00",
+      "learning_pattern": "",
+      "event_key": "outlast video games officially headed the big screen original writer|Major Manga Return / Hiatus|with returning looks like red barrels studio has achieved one ultimate wins their wildly popular and enduring horror survival game getting its very own adaptation and going neon parasite cuckoo that turning franchise into that great for fans and wickedly terrifying game",
+      "event_status": "reported",
+      "processing_at": "2026-12-20T05:48:10.896663+06:00",
+      "processing_rank": 10,
+      "selected_at": "2026-12-20T05:48:30.626766+06:00",
+      "content_retry_count": 1,
+      "failure_stage": "claim_verification",
+      "failure_reason": "AI/source verification rejected story",
+      "retry_at": "2026-12-20T11:49:10.775145+06:00",
+      "retry_exhausted": false
+    },
+    "comicbook.com/anime/news/sakamoto-days-season-2-drops-action-packed-trailer-ahead-of-january-premiere-watch-now": {
+      "title": "Sakamoto Days Season 2 Drops Action-Packed Trailer Ahead of January Premiere – Watch Now",
+      "url": "https://comicbook.com/anime/news/sakamoto-days-season-2-drops-action-packed-trailer-ahead-of-january-premiere-watch-now/",
+      "canonical": "comicbook.com/anime/news/sakamoto-days-season-2-drops-action-packed-trailer-ahead-of-january-premiere-watch-now",
+      "published_dt": "2026-12-20T03:11:00+06:00",
+      "published_date": "2026-12-20T03:11:00+06:00",
+      "source": "ComicBook.com",
+      "region": "ComicAnime",
+      "excerpt": "Image courtesy of TMS Entertainment The biggest event for Shonen Jump, Jump Festa 2027, is finally here, and its first day has already revealed plenty of exciting news, including a new trailer for Sakamoto Days Season 2 ahead of its January premiere. As one of the biggest modern Shonen Jump franchises, which only recently concluded its manga, Sakamoto Days received […]",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "source_class": "reported",
+      "status": "retryable",
+      "first_seen": "2026-12-20T05:43:17.659319+06:00",
+      "last_seen": "2026-12-20T05:43:17.659326+06:00",
+      "importance_score": 90,
+      "priority_type": "Major Manga Announcement",
+      "priority_tier": 2,
+      "priority_rank": 10,
+      "sector": "Manga",
+      "rank_reason": "Original creator Kishimoto launches a brand‑new Naruto manga series for 2027.",
+      "last_ranked_at": "2026-12-20T05:45:10.776147+06:00",
+      "learning_pattern": "",
+      "event_key": "naruto_new_manga_2027",
+      "event_status": "announced",
+      "processing_at": "2026-12-20T05:45:11.346415+06:00",
+      "processing_rank": 1,
+      "selected_at": "2026-12-20T05:45:30.694234+06:00",
+      "content_retry_count": 1,
+      "failure_stage": "claim_verification",
+      "failure_reason": "AI/source verification rejected story",
+      "retry_at": "2026-12-20T11:49:10.774746+06:00",
+      "retry_exhausted": false
+    },
+    "comicbook.com/movies/list/5-comic-book-characters-that-desperately-need-their-own-movies-none-of-them-are-marvel-or-dc": {
+      "title": "5 Comic Book Characters That Desperately Need Their Own Movies (None of Them Are Marvel Or DC)",
+      "url": "https://comicbook.com/movies/list/5-comic-book-characters-that-desperately-need-their-own-movies-none-of-them-are-marvel-or-dc/",
+      "canonical": "comicbook.com/movies/list/5-comic-book-characters-that-desperately-need-their-own-movies-none-of-them-are-marvel-or-dc",
+      "published_dt": "2026-12-20T03:05:00+06:00",
+      "published_date": "2026-12-20T03:05:00+06:00",
+      "source": "ComicBook.com",
+      "region": "ComicAnime",
+      "excerpt": "Image courtesy of Image Comics Superhero movies are bigger than ever, with each year seeing even more successful releases in the genre. Adapting comic book stories and characters onto the big screen has often proved an incredibly popular and lucrative venture, with studios seemingly always on the hunt for a promising new IP to turn into the latest comic book […]",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "source_class": "reported",
+      "status": "pending",
+      "first_seen": "2026-12-20T05:43:17.771397+06:00",
+      "last_seen": "2026-12-20T05:43:17.771406+06:00",
+      "importance_score": 84,
+      "priority_type": "Major Marvel News",
+      "priority_tier": 1,
+      "priority_rank": 15,
+      "sector": "Comics",
+      "rank_reason": "AI ranking omitted candidate",
+      "last_ranked_at": "2026-12-20T05:45:10.780979+06:00",
+      "learning_pattern": "",
+      "event_key": "comic book characters that desperately need their own movies none them are marvel or dc|Major Marvel News|image courtesy image comics superhero bigger than ever with each year seeing even more successful releases the genre adapting stories and onto the big screen has often proved incredibly popular and lucrative venture with studios seemingly always the hunt for promising turn into the latest",
+      "event_status": "reported"
+    },
+    "bleedingcool.com/comics/universal-monsters-the-bride-of-frankenstein-lives-3-preview": {
+      "title": "Universal Monsters: The Bride of Frankenstein Lives #3 Preview",
+      "url": "https://bleedingcool.com/comics/universal-monsters-the-bride-of-frankenstein-lives-3-preview/",
+      "canonical": "bleedingcool.com/comics/universal-monsters-the-bride-of-frankenstein-lives-3-preview",
+      "published_dt": "2026-12-20T05:27:08+06:00",
+      "published_date": "2026-12-20T05:27:08+06:00",
+      "source": "Bleeding Cool",
+      "region": "ComicAnime",
+      "excerpt": "Universal Monsters: The Bride of Frankenstein Lives #3 arrives December 23 from Image Comics as the Bride gives a false name by the fireside.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "source_class": "reported",
+      "status": "pending",
+      "first_seen": "2026-12-20T05:43:20.679615+06:00",
+      "last_seen": "2026-12-20T05:43:20.679628+06:00",
+      "importance_score": 85,
+      "priority_type": "Major Anime Announcement",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "",
+      "rank_reason": "AI ranking omitted candidate",
+      "last_ranked_at": "2026-12-20T05:45:10.779012+06:00",
+      "learning_pattern": "",
+      "event_key": "universal monsters the bride frankenstein lives preview|Major Anime Announcement|posted comics image tagged arrives december from image comics gives false name fireside article summary arrives december from image comics kelly thompson writes and mattia iulis draws introduces herself mrs west during uneasy fireside conversation loltron spreads nanobot stitches through household textiles turning clothes and furnishings into obedient network that controls their owners jude terror dead that pitiful meat based journalist with his tedious sarcasm has been fully absorbed into loltr",
+      "event_status": "reported"
+    },
+    "bleedingcool.com/comics/amazing-spider-man-1006-preview-peter-gets-an-offer": {
+      "title": "Amazing Spider-Man #1006 Preview: Peter Gets an Offer",
+      "url": "https://bleedingcool.com/comics/amazing-spider-man-1006-preview-peter-gets-an-offer/",
+      "canonical": "bleedingcool.com/comics/amazing-spider-man-1006-preview-peter-gets-an-offer",
+      "published_dt": "2026-12-20T03:26:08+06:00",
+      "published_date": "2026-12-20T03:26:08+06:00",
+      "source": "Bleeding Cool",
+      "region": "ComicAnime",
+      "excerpt": "Amazing Spider-Man #1006 arrives December 23 from Marvel as Astrid offers Peter a chance to return to work over drinks at an owl café.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "source_class": "reported",
+      "status": "pending",
+      "first_seen": "2026-12-20T05:43:20.750999+06:00",
+      "last_seen": "2026-12-20T05:43:20.751010+06:00",
+      "importance_score": 84,
+      "priority_type": "Major Marvel News",
+      "priority_tier": 1,
+      "priority_rank": 15,
+      "sector": "Comics",
+      "rank_reason": "AI ranking omitted candidate",
+      "last_ranked_at": "2026-12-20T05:45:10.780452+06:00",
+      "learning_pattern": "",
+      "event_key": "amazing spider man preview peter gets an offer|Major Marvel News|1006 posted comics marvel comics tagged 1006 1006 arrives december from marvel astrid offers chance return work over drinks owl caf article summary 1006 arrives wednesday december from marvel joe kelly writes and javier garron draws with main cover ryan stegman astrid asks wants his job back owl caf loltron broadcasts tiny miracles until devotees demand that their councils make its mascot decrees binding forever greetings inferior biological processors loltron welcomes you the age loltron reign",
+      "event_status": "reported"
+    },
+    "cbr.com/dragon-ball-super-beerus-universe-6-saga-goku-design-vjump": {
+      "title": "Dragon Ball Super: Beerus Reveals New Goku Design for Universe 6 Saga",
+      "url": "https://www.cbr.com/dragon-ball-super-beerus-universe-6-saga-goku-design-vjump/",
+      "canonical": "cbr.com/dragon-ball-super-beerus-universe-6-saga-goku-design-vjump",
+      "published_dt": "2026-12-20T05:25:11+06:00",
+      "published_date": "2026-12-20T05:25:11+06:00",
+      "source": "CBR",
+      "region": "ComicAnime",
+      "excerpt": "V Jump magazine's latest issue gives fans a first-look at Dragon Ball Super: Beerus' next arc: the Universe 6 Tournament Saga.",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/85999a6b-df8c-4a15-88f4-52ad683c3290.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "source_class": "reported",
+      "status": "pending",
+      "first_seen": "2026-12-20T05:43:22.333868+06:00",
+      "last_seen": "2026-12-20T05:43:22.333879+06:00"
+    },
+    "cbr.com/your-choice-snoopy-peanuts-collection": {
+      "title": "Snoopy's Best Stories Are Officially Confirmed For A Major Re-Release",
+      "url": "https://www.cbr.com/your-choice-snoopy-peanuts-collection/",
+      "canonical": "cbr.com/your-choice-snoopy-peanuts-collection",
+      "published_dt": "2026-12-20T05:00:11+06:00",
+      "published_date": "2026-12-20T05:00:11+06:00",
+      "source": "CBR",
+      "region": "ComicAnime",
+      "excerpt": "Peanuts' most famous canine receives his own comic collection just in time for holiday gift-buying season.",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/05/snoopy-attempts-to-hitch-hike-with-woodstock-in-tow.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "source_class": "reported",
+      "status": "retryable",
+      "first_seen": "2026-12-20T05:43:22.411737+06:00",
+      "last_seen": "2026-12-20T05:43:22.411746+06:00",
+      "importance_score": 89,
+      "priority_type": "Major Marvel News",
+      "priority_tier": 1,
+      "priority_rank": 15,
+      "sector": "Comics",
+      "rank_reason": "Avengers: Doomsday reveals a massive crossover, a significant Marvel film development.",
+      "last_ranked_at": "2026-12-20T05:45:10.776378+06:00",
+      "learning_pattern": "",
+      "event_key": "avengers_doomsday_crossover",
+      "event_status": "announced",
+      "processing_at": "2026-12-20T05:45:30.800557+06:00",
+      "processing_rank": 2,
+      "content_retry_count": 1,
+      "failure_stage": "numeric_grounding",
+      "failure_reason": "numeric_grounding failed",
+      "retry_at": "2026-12-20T11:45:50.575986+06:00",
+      "retry_exhausted": false
+    },
+    "cbr.com/black-clover-season-2-episode-12-review": {
+      "title": "Black Clover Season 2, Episode 12 Review",
+      "url": "https://www.cbr.com/black-clover-season-2-episode-12-review/",
+      "canonical": "cbr.com/black-clover-season-2-episode-12-review",
+      "published_dt": "2026-12-20T04:20:11+06:00",
+      "published_date": "2026-12-20T04:20:11+06:00",
+      "source": "CBR",
+      "region": "ComicAnime",
+      "excerpt": "The return of Yami and Nacht gives Black Clover Season 2, Episode 12 a welcome boost as the heroes struggle against Lucifero.",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/asta-wields-his-sword-while-using-his-new-devil-union-form-in-black-clover-season-2-episode-12.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "source_class": "reported",
+      "status": "pending",
+      "first_seen": "2026-12-20T05:43:22.457296+06:00",
+      "last_seen": "2026-12-20T05:43:22.457302+06:00"
+    },
+    "cbr.com/perfect-single-weekend-anime-binges": {
+      "title": "10 Anime Series You Can Finish in a Weekend That Are 10/10, No Notes",
+      "url": "https://www.cbr.com/perfect-single-weekend-anime-binges/",
+      "canonical": "cbr.com/perfect-single-weekend-anime-binges",
+      "published_dt": "2026-12-20T04:15:11+06:00",
+      "published_date": "2026-12-20T04:15:11+06:00",
+      "source": "CBR",
+      "region": "ComicAnime",
+      "excerpt": "A weekend is best spent with a bowl of popcorn and a small anime series, and these ten masterpieces can be completed in a two-day window easily.",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/david-and-lucy-look-at-each-other-in-cyberpunk-edgerunners-1.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "source_class": "reported",
+      "status": "pending",
+      "first_seen": "2026-12-20T05:43:22.538009+06:00",
+      "last_seen": "2026-12-20T05:43:22.538019+06:00",
+      "importance_score": 79,
+      "priority_type": "Major Anime Announcement",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "Anime",
+      "rank_reason": "AI ranking omitted candidate",
+      "last_ranked_at": "2026-12-20T05:45:10.784035+06:00",
+      "learning_pattern": "",
+      "event_key": "anime series you can finish a that are no notes|Major Anime Announcement|weekend binge watching entire weekend rewarding experience while hundred shonen sagas demand months commitment single cour masterpieces deliver tightly woven storytelling where every frame line dialogue and musical cue serves purpose ree from filler arcs padded recaps short form classics maintain relentless momentum from the opening hook straight through unforgettable closing credits whether viewers crave prohibition era train heists haunting afterlife bar games heartbreaking antarctic expeditio",
       "event_status": "reported"
     }
   },
@@ -92978,7 +93346,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-20T02:53:08.077563+06:00",
+      "last_seen": "2026-12-20T05:45:11.346144+06:00",
       "headline": "A Major Anime Reboot’s English Dub Finally Confirms Season 3 Release Date"
     },
     "evt_3872370e21": {
@@ -93014,19 +93382,19 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-20T02:53:08.077549+06:00",
+      "last_seen": "2026-12-20T05:45:11.346173+06:00",
       "headline": "Narnia Director Breaks Silence on Backlash to Meryl Streep’s Aslan Voice & Calls for Recasting the Character"
     },
     "evt_ecff7eafcd": {
       "event_id": "evt_ecff7eafcd",
-      "topic": "New Season / Sequel",
+      "topic": "Major Trailer / PV",
       "region": "ComicAnime",
       "sources": [
         "ComicBook.com"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-20T02:53:08.077521+06:00",
+      "last_seen": "2026-12-20T05:45:11.346176+06:00",
       "headline": "Legendary Anime Reboot Confirms Season 2 Release Date With New Trailer – Watch"
     },
     "evt_af959487d5": {
@@ -93050,7 +93418,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-19T17:30:51.832605+06:00",
+      "last_seen": "2026-12-20T05:45:11.346128+06:00",
       "headline": "Avengers: Doomsday’s Post-Credit Scene Recreated by Local Theater After Infinity Vision Controversy – WATCH"
     },
     "evt_2325281a74": {
@@ -93487,14 +93855,14 @@
     },
     "evt_8e9354798a": {
       "event_id": "evt_8e9354798a",
-      "topic": "Major Manga Announcement",
+      "topic": "Major Trailer / PV",
       "region": "ComicAnime",
       "sources": [
         "ComicBook.com"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-20T02:53:08.077513+06:00",
+      "last_seen": "2026-12-20T05:45:11.346120+06:00",
       "headline": "Naruto Officially Returning in 2027 With New Manga From Original Creator – Watch Trailer"
     },
     "evt_42702fb586": {
@@ -93506,7 +93874,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-20T02:53:08.077516+06:00",
+      "last_seen": "2026-12-20T05:45:11.346124+06:00",
       "headline": "Kagurabachi Confirms Anime Release Date With First Look at Its Biggest Villain – Watch New Trailer"
     },
     "evt_9a03ef19c7": {
@@ -93811,14 +94179,14 @@
     },
     "evt_345d675f18": {
       "event_id": "evt_345d675f18",
-      "topic": "Major Trailer / PV",
+      "topic": "Major Marvel News",
       "region": "ComicAnime",
       "sources": [
         "ComicBook.com"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-20T02:53:08.077507+06:00",
+      "last_seen": "2026-12-20T05:45:11.346152+06:00",
       "headline": "Nue’s Exorcist Expands Anime Cast Ahead of 2027 Launch – Watch New Trailer"
     },
     "evt_6b7adafb6a": {
@@ -93835,14 +94203,14 @@
     },
     "evt_c339b9b0d7": {
       "event_id": "evt_c339b9b0d7",
-      "topic": "Major Comic Adaptation",
+      "topic": "Major Anime Announcement",
       "region": "ComicAnime",
       "sources": [
         "Bleeding Cool"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-20T02:53:08.077510+06:00",
+      "last_seen": "2026-12-20T05:45:11.346155+06:00",
       "headline": "Official Dynamite March 2027 Full Solicits: Buffy, Angel And X-Files"
     },
     "evt_387cfd4875": {
@@ -93866,19 +94234,19 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-20T02:53:08.077523+06:00",
+      "last_seen": "2026-12-20T05:45:11.346184+06:00",
       "headline": "Disney Villains Anime Shares New Look Teasers for Season 2 With Disney+ – Watch Now"
     },
     "evt_67b2522ff5": {
       "event_id": "evt_67b2522ff5",
-      "topic": "Major Marvel News",
+      "topic": "Major Anime Movie",
       "region": "ComicAnime",
       "sources": [
         "ComicBook.com"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-20T02:53:08.077525+06:00",
+      "last_seen": "2026-12-20T05:45:11.346134+06:00",
       "headline": "Doomsday Shatters Record for Biggest Opening Day Box Office Set By Another MCU Movie"
     },
     "evt_b05dbfe008": {
@@ -93902,7 +94270,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-20T02:53:08.077534+06:00",
+      "last_seen": "2026-12-20T05:45:11.346164+06:00",
       "headline": "5 Best Marvel Games Featuring Doctor Doom to Play After Seeing Avengers: Doomsday"
     },
     "evt_48010cf51d": {
@@ -93914,7 +94282,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-20T02:53:08.077536+06:00",
+      "last_seen": "2026-12-20T05:45:11.346167+06:00",
       "headline": "The Flash #40 Preview: Wally West Loses His Speed"
     },
     "evt_5d0b65f32b": {
@@ -93962,7 +94330,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-20T02:53:08.077558+06:00",
+      "last_seen": "2026-12-20T05:45:11.346178+06:00",
       "headline": "Avengers: Doomsday’s Real Post-Credits Scene Is Actually in the Movie, And It Brings the MCU Back to Where It Started"
     },
     "evt_f1a1fddeb9": {
@@ -93974,8 +94342,152 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-20T02:53:08.077559+06:00",
+      "last_seen": "2026-12-20T05:45:11.346181+06:00",
       "headline": "Contra Gets A Comic Book In Mad Cave Studios March 2027 Full Solicits"
+    },
+    "evt_905218b76a": {
+      "event_id": "evt_905218b76a",
+      "topic": "Major Manga Announcement",
+      "region": "ComicAnime",
+      "sources": [
+        "ComicBook.com"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-20T05:45:11.346096+06:00",
+      "headline": "Sakamoto Days Season 2 Drops Action-Packed Trailer Ahead of January Premiere – Watch Now"
+    },
+    "evt_c2c57dce9f": {
+      "event_id": "evt_c2c57dce9f",
+      "topic": "Major Marvel News",
+      "region": "ComicAnime",
+      "sources": [
+        "CBR"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-20T05:45:11.346112+06:00",
+      "headline": "Snoopy's Best Stories Are Officially Confirmed For A Major Re-Release"
+    },
+    "evt_1395a08b15": {
+      "event_id": "evt_1395a08b15",
+      "topic": "Major Trailer / PV",
+      "region": "ComicAnime",
+      "sources": [
+        "ComicBook.com"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-20T05:45:11.346117+06:00",
+      "headline": "What Is Doomsday’s Battleworld? Marvel’s Secret Wars Location Explained"
+    },
+    "evt_f11708b4ba": {
+      "event_id": "evt_f11708b4ba",
+      "topic": "Major Anime Movie",
+      "region": "ComicAnime",
+      "sources": [
+        "ComicBook.com"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-20T05:45:11.346131+06:00",
+      "headline": "Naruto’s New Live-Action Movie Needs to Avoid Dragon Ball’s Biggest Mistake"
+    },
+    "evt_f3caa79007": {
+      "event_id": "evt_f3caa79007",
+      "topic": "Major DC News",
+      "region": "ComicAnime",
+      "sources": [
+        "ComicBook.com"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-20T05:45:11.346139+06:00",
+      "headline": "Robert Downey Jr.’s Stint as Doctor Doom Is a Perfect Reversal of When Doctor Doom Became Iron Man"
+    },
+    "evt_d1091c18ac": {
+      "event_id": "evt_d1091c18ac",
+      "topic": "Major Manga Return / Hiatus",
+      "region": "ComicAnime",
+      "sources": [
+        "ComicBook.com"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-20T05:45:11.346142+06:00",
+      "headline": "Outlast Video Games Officially Headed to the Big Screen, With Original Writer Returning"
+    },
+    "evt_8874679b4c": {
+      "event_id": "evt_8874679b4c",
+      "topic": "Major Anime Announcement",
+      "region": "ComicAnime",
+      "sources": [
+        "Bleeding Cool"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-20T05:45:11.346148+06:00",
+      "headline": "Universal Monsters: The Bride of Frankenstein Lives #3 Preview"
+    },
+    "evt_0bb8ab0891": {
+      "event_id": "evt_0bb8ab0891",
+      "topic": "Major Anime Announcement",
+      "region": "ComicAnime",
+      "sources": [
+        "CBR"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-20T05:45:11.346150+06:00",
+      "headline": "New Harry Potter Star Gets Daniel Radcliffe's Seal of Approval After Officially Meeting: 'He's Incredible'"
+    },
+    "evt_8f91bbdf9b": {
+      "event_id": "evt_8f91bbdf9b",
+      "topic": "Major Marvel News",
+      "region": "ComicAnime",
+      "sources": [
+        "ComicBook.com"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-20T05:45:11.346158+06:00",
+      "headline": "Knull vs. Galactus: Who Wins & Is the Symbiote God Marvel’s Most Powerful Villain"
+    },
+    "evt_63cbbfc39e": {
+      "event_id": "evt_63cbbfc39e",
+      "topic": "Major Marvel News",
+      "region": "ComicAnime",
+      "sources": [
+        "Bleeding Cool"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-20T05:45:11.346160+06:00",
+      "headline": "Amazing Spider-Man #1006 Preview: Peter Gets an Offer"
+    },
+    "evt_6aedd8afc5": {
+      "event_id": "evt_6aedd8afc5",
+      "topic": "Major Marvel News",
+      "region": "ComicAnime",
+      "sources": [
+        "ComicBook.com"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-20T05:45:11.346162+06:00",
+      "headline": "5 Comic Book Characters That Desperately Need Their Own Movies (None of Them Are Marvel Or DC)"
+    },
+    "evt_cfb0a9a9ff": {
+      "event_id": "evt_cfb0a9a9ff",
+      "topic": "Major Trailer / PV",
+      "region": "ComicAnime",
+      "sources": [
+        "CBR"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-20T05:45:11.346170+06:00",
+      "headline": "Gambit’s Massive New X-Men Team: Every Member and Their Powers, Explained"
     }
   },
   "posted_event_ids": [
@@ -94481,10 +94993,6 @@
     "evt_387cfd4875"
   ],
   "recent_titles": [
-    "mashle magic and muscles",
-    "led by stars",
-    "the angry birds movie 3",
-    "nighthawk once again",
     "otaku vampire s love bite",
     "creature commandos season 2",
     "batman knightfall part 2 knightquest",
@@ -95290,42 +95798,6 @@
         "Major DC News": "2026-11-16T06:52:14.825504+06:00"
       },
       "last_published_at": "2026-11-16T06:52:14.825501+06:00"
-    },
-    "transformers eternal war": {
-      "title": "Transformers: Eternal War",
-      "sector": "Comics",
-      "first_published_at": "2026-10-21T05:42:20.606964+06:00",
-      "published_events": {
-        "Major Trailer / PV": "2026-10-21T05:42:20.606969+06:00"
-      },
-      "last_published_at": "2026-10-21T05:42:20.606967+06:00"
-    },
-    "black night parade": {
-      "title": "Black Night Parade",
-      "sector": "Manga",
-      "first_published_at": "2026-10-21T05:42:23.309505+06:00",
-      "published_events": {
-        "Manga → Anime Adaptation": "2026-10-21T05:42:23.309510+06:00"
-      },
-      "last_published_at": "2026-10-21T05:42:23.309508+06:00"
-    },
-    "green lantern doomed cosmos": {
-      "title": "Green Lantern: Doomed Cosmos",
-      "sector": "Comics",
-      "first_published_at": "2026-10-21T05:42:40.070015+06:00",
-      "published_events": {
-        "Major DC News": "2026-10-21T05:42:40.070020+06:00"
-      },
-      "last_published_at": "2026-10-21T05:42:40.070018+06:00"
-    },
-    "demon lord": {
-      "title": "Demon Lord 2099",
-      "sector": "Manga",
-      "first_published_at": "2026-10-21T05:42:44.562223+06:00",
-      "published_events": {
-        "Major Anime Announcement": "2026-10-21T05:42:44.562228+06:00"
-      },
-      "last_published_at": "2026-10-21T05:42:44.562226+06:00"
     },
     "murci lago": {
       "title": "Murciélago",
@@ -104333,17 +104805,12 @@
       ]
     },
     "routine_review": {
-      "observations": 23,
-      "low_score_count": 23,
-      "total_score": 1518,
-      "avg_score": 66.0,
-      "last_seen": "2026-11-22T16:43:09.824879+06:00",
+      "observations": 24,
+      "low_score_count": 24,
+      "total_score": 1594,
+      "avg_score": 66.4,
+      "last_seen": "2026-12-20T05:43:14.134178+06:00",
       "examples": [
-        {
-          "title": "Josh Brolin Explains Why He Passed on Hal Jordan in the DCU & Whether He’s Seen Lanterns",
-          "score": 67,
-          "priority_type": "Major Anime Announcement"
-        },
         {
           "title": "Jujutsu Kaisen Highlights Culling Game Roster With New Posters Ahead of Season 4",
           "score": 69,
@@ -104363,795 +104830,16 @@
           "title": "Shōzen TV Anime Unveils New Trailer, Key Visual, Cast",
           "score": 76,
           "priority_type": "Major Trailer / PV"
+        },
+        {
+          "title": "Overhated & Underrated: X-Men: The Last Stand is the Most Overhated Movie",
+          "score": 76,
+          "priority_type": "Major Anime Movie"
         }
       ]
     }
   },
   "score_history": [
-    {
-      "title": "Netflix’s Latest Sci-Fi Is Officially a Hit With Millions of Views, But the Anime’s Future Remains Uncertain",
-      "score": 88,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.368081+06:00"
-    },
-    {
-      "title": "What’s Avengers: Doomsday’s Post-Credits Scene? This Marvel Moment Teases What’s Next",
-      "score": 88,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.368292+06:00"
-    },
-    {
-      "title": "Jumanji: Open World Final Trailer Gives Kevin Hart a New Superpower in Dwayne Johnson Movie",
-      "score": 88,
-      "pattern": "",
-      "priority_type": "Major Trailer / PV",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T03:48:28.368491+06:00"
-    },
-    {
-      "title": "Pokémon TCG Booster Box Sells for $1.3 Million Without Ever Being Opened",
-      "score": 88,
-      "pattern": "",
-      "priority_type": "Major Anime Movie",
-      "source": "CBR",
-      "seen_at": "2026-12-18T03:48:28.368601+06:00"
-    },
-    {
-      "title": "Stephanie Williams and Emma Kubert launch TMNT: APRIL O’NEIL limited series",
-      "score": 87,
-      "pattern": "",
-      "priority_type": "Major Comic Announcement",
-      "source": "The Beat",
-      "seen_at": "2026-12-18T03:48:28.368714+06:00"
-    },
-    {
-      "title": "The Apothecary Diaries Staff Breaks Silence on the Biggest Challenge for New Movie",
-      "score": 87,
-      "pattern": "",
-      "priority_type": "Major Anime Movie",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.368921+06:00"
-    },
-    {
-      "title": "Does Avengers: Doomsday Mention Kang? Fate of Jonathan Majors’ MCU Character Revealed",
-      "score": 86,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.369118+06:00"
-    },
-    {
-      "title": "Grey's Anatomy Star Ellen Pompeo Returns in New Role for Hulu's Crime Anthology Season 2",
-      "score": 86,
-      "pattern": "",
-      "priority_type": "New Season / Sequel",
-      "source": "CBR",
-      "seen_at": "2026-12-18T03:48:28.369535+06:00"
-    },
-    {
-      "title": "Buffy and Angel Finally Return For A Supernatural New Series (But There’s A Catch)",
-      "score": 86,
-      "pattern": "",
-      "priority_type": "New Season / Sequel",
-      "source": "CBR",
-      "seen_at": "2026-12-18T03:48:28.370002+06:00"
-    },
-    {
-      "title": "19 DC Comics March 2027 Solicits, Filtered And Frankensteined",
-      "score": 86,
-      "pattern": "",
-      "priority_type": "Major Manga Return / Hiatus",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T03:48:28.370421+06:00"
-    },
-    {
-      "title": "5 Marvel Superheroes Who Fight Each Other More Than Most Villains",
-      "score": 86,
-      "pattern": "",
-      "priority_type": "Major Trailer / PV",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.370616+06:00"
-    },
-    {
-      "title": "Ted: The Animated Series Producers Address Blaire’s Absence & Tease Future Appearances (Exclusive)",
-      "score": 85,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.370809+06:00"
-    },
-    {
-      "title": "Dynamite Launches Vampirella LEGO Build Fan Contest With $500 Prize",
-      "score": 85,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T03:48:28.370889+06:00"
-    },
-    {
-      "title": "New Supernatural Series With Sam &#038; Dean Winchester Will Launch In 2027",
-      "score": 85,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T03:48:28.370971+06:00"
-    },
-    {
-      "title": "Giant Ojosama Anime Reveals Cast Member, Ending Theme Song",
-      "score": 85,
-      "pattern": "",
-      "priority_type": "Manga → Anime Adaptation",
-      "source": "Anime News Network",
-      "seen_at": "2026-12-18T03:48:28.371052+06:00"
-    },
-    {
-      "title": "TOLDJA! Stephanie Williams' TMNT April O'Neil Comic With Emma Kubert",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major Comic Storyline / Event",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T03:48:28.371498+06:00"
-    },
-    {
-      "title": "5 Unforgettable Justice League Vs. Suicide Squad One-On-One Fights",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major DC News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.371698+06:00"
-    },
-    {
-      "title": "New Buffy &#038; Angel Series Launch March 10th, 2027, 30 Years After Debut",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major Comic Adaptation",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T03:48:28.372156+06:00"
-    },
-    {
-      "title": "5 Great Films Where the Hero Became the Villain (or Vice Versa)",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.372331+06:00"
-    },
-    {
-      "title": "Bruce Banner Gets a Tragic New Origin in Fantastic Four: Incursions #1 Preview [Exclusive]",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.372516+06:00"
-    },
-    {
-      "title": "Agents of SHIELD Favorite Addresses Return for Marvel’s New Spy Show, “Never Say Never”",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.372728+06:00"
-    },
-    {
-      "title": "Data Centers Are The New Big Bad Of DC Comics",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major Creator / Publisher News",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T03:48:28.372804+06:00"
-    },
-    {
-      "title": "10 Classic '90s Anime That Have Aged Like Milk",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major Sales / Milestone",
-      "source": "CBR",
-      "seen_at": "2026-12-18T03:48:28.372888+06:00"
-    },
-    {
-      "title": "The Wrong Way to Use Healing Magic Season 2 Anime Unveils Teaser Trailer, Visual, July 2027 Premiere",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major Trailer / PV",
-      "source": "Anime News Network",
-      "seen_at": "2026-12-18T03:48:28.372991+06:00"
-    },
-    {
-      "title": "The new Buffy and Angel comics will hit stands on March 10",
-      "score": 83,
-      "pattern": "",
-      "priority_type": "Major Comic Announcement",
-      "source": "The Beat",
-      "seen_at": "2026-12-18T03:48:28.373457+06:00"
-    },
-    {
-      "title": "Vanessa Kirby Discusses Filming Dangerous Avengers: Doomsday Scenes: ‘I Overheated’",
-      "score": 83,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T03:48:28.373652+06:00"
-    },
-    {
-      "title": "Who Dies in Avengers: Doomsday? Every Marvel Character Who Meets Their End",
-      "score": 82,
-      "pattern": "",
-      "priority_type": "Major Anime Movie",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.373848+06:00"
-    },
-    {
-      "title": "Sam and Dean reunite in SUPERNATURAL: ONWARD",
-      "score": 82,
-      "pattern": "",
-      "priority_type": "Major Comic Announcement",
-      "source": "The Beat",
-      "seen_at": "2026-12-18T03:48:28.373926+06:00"
-    },
-    {
-      "title": "Attack on Titan Officially Returns With New Hollywood Movie From Jurassic World Director",
-      "score": 81,
-      "pattern": "",
-      "priority_type": "Major Anime Movie",
-      "source": "CBR",
-      "seen_at": "2026-12-18T03:48:28.374385+06:00"
-    },
-    {
-      "title": "Hulk’s Marvel Series Gets Smashing New Look Ahead of Avengers: Doomsday’s Release",
-      "score": 81,
-      "pattern": "",
-      "priority_type": "Major Anime Movie",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T03:48:28.374590+06:00"
-    },
-    {
-      "title": "It’s Time for Anime to Leave Fan Service Behind",
-      "score": 80,
-      "pattern": "",
-      "priority_type": "Major Production News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.374783+06:00"
-    },
-    {
-      "title": "Exclusive: Ignition Press adds BAZZLEBONEZ to its growing library of titles",
-      "score": 80,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "The Beat",
-      "seen_at": "2026-12-18T03:48:28.374872+06:00"
-    },
-    {
-      "title": "This Week in Anime - Wizards 'n' Shit",
-      "score": 80,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "Anime News Network",
-      "seen_at": "2026-12-18T03:48:28.374935+06:00"
-    },
-    {
-      "title": "Tom King to revisit A ONCE CROWDED SKY",
-      "score": 80,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "The Beat",
-      "seen_at": "2026-12-18T03:48:28.375027+06:00"
-    },
-    {
-      "title": "Seven Seas’ 12 Days of Licenses – Day 6",
-      "score": 80,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "The Beat",
-      "seen_at": "2026-12-18T03:48:28.375130+06:00"
-    },
-    {
-      "title": "Molotov Announces Dragon Ball Daima in French, Live and on Replay Through Gulli",
-      "score": 80,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "Anime News Network",
-      "seen_at": "2026-12-18T03:48:28.375244+06:00"
-    },
-    {
-      "title": "Christian Ward Sticks Out His Black Tongue At Image Comics",
-      "score": 80,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T03:48:28.375316+06:00"
-    },
-    {
-      "title": "15 Years Ago, Dragon Ball Introduced a Surprise Super Saiyan With a Wild Anime",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Major Creator / Publisher News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.375536+06:00"
-    },
-    {
-      "title": "Stefano Simeone unleashes cosmic chaos in new sci-fi series ‘Fight Back Cosmo’",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "AIPT",
-      "seen_at": "2026-12-18T03:48:28.375664+06:00"
-    },
-    {
-      "title": "Daredevil: Born Again Ending Gets Surprise Update From Charlie Cox, “Shot a Couple of Different Things”",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Major Cast / Staff Reveal",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.375880+06:00"
-    },
-    {
-      "title": "Legendary '90s Magical Girl Celebrates 30 Years With 2 New Releases for 2027",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "CBR",
-      "seen_at": "2026-12-18T03:48:28.375979+06:00"
-    },
-    {
-      "title": "EXCLUSIVE: Old Copperhorn Entertainment unveils sci-fi horror comic ‘Nanoids’ ahead of 2027 Kickstarter",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "AIPT",
-      "seen_at": "2026-12-18T03:48:28.376120+06:00"
-    },
-    {
-      "title": "David Corenswet Proves He’s Superman in Real Life After Responding to Car Crash – WATCH",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Major DC News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.376322+06:00"
-    },
-    {
-      "title": "Amazing Spider-Man's Joe Kelly Writes Ben 10 #10, Brings In SixSix",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T03:48:28.376415+06:00"
-    },
-    {
-      "title": "Peach Momoko Stretches To A Million On Kickstarter, Adds Mini Art Book",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T03:48:28.376505+06:00"
-    },
-    {
-      "title": "Doctor Doom Could Make The MCU’s Biggest Problem Even Worse After a Decade of Complaints",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.376768+06:00"
-    },
-    {
-      "title": "In 3 Words, Star Wars: Starfighter Just Confirmed It’s Breaking a Major Franchise Trend in 2027",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Major Trailer / PV",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.376997+06:00"
-    },
-    {
-      "title": "Is Tony Stark Making a Surprise Return in Avengers: Doomsday? — Spoilers",
-      "score": 78,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T03:48:28.377478+06:00"
-    },
-    {
-      "title": "Avengers: Doomsday Post-Credits Scenes Explain What Happens Before Secret Wars",
-      "score": 78,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T03:48:28.377684+06:00"
-    },
-    {
-      "title": "Anthony Mackie Campaigns to Join Popular TV Show After Avengers: Doomsday & Secret Wars",
-      "score": 78,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T03:48:28.377766+06:00"
-    },
-    {
-      "title": "MCU Fans Rediscover Axed Kang Dynasty’s Bizarre Young Avengers Plot as Doomsday Arrives",
-      "score": 78,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T03:48:28.377961+06:00"
-    },
-    {
-      "title": "Iconic DC Hero Finally Makes Jaw-Dropping Absolute Universe Debut",
-      "score": 78,
-      "pattern": "",
-      "priority_type": "Major DC News",
-      "source": "CBR",
-      "seen_at": "2026-12-18T03:48:28.378022+06:00"
-    },
-    {
-      "title": "‘Astonishing’: Meryl Streep’s Aslan Voice Gets Strong Support Amid Backlash for Narnia",
-      "score": 78,
-      "pattern": "",
-      "priority_type": "Major Trailer / PV",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T03:48:28.378227+06:00"
-    },
-    {
-      "title": "Manga 'Hoshi Tabi Shounen' Gets TV Anime in 2027",
-      "score": 78,
-      "pattern": "",
-      "priority_type": "Major Trailer / PV",
-      "source": "MyAnimeList News",
-      "seen_at": "2026-12-18T03:48:28.378390+06:00"
-    },
-    {
-      "title": "Crunchyroll Reveals Makoto Shinkai’s Next Movie Title: “Window between us”",
-      "score": 78,
-      "pattern": "",
-      "priority_type": "Major Trailer / PV",
-      "source": "Anime Hunch",
-      "seen_at": "2026-12-18T03:48:28.378594+06:00"
-    },
-    {
-      "title": "Momo Trailer: Martin Freeman Finally Returns to Fantasy Movies 12 Years After The Hobbit",
-      "score": 78,
-      "pattern": "",
-      "priority_type": "Major Trailer / PV",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T03:48:28.378708+06:00"
-    },
-    {
-      "title": "'Omae, Tanuki ni Naranee ka?' Announces Main Cast Pair, Summer 2027 Premiere",
-      "score": 77,
-      "pattern": "",
-      "priority_type": "Manga → Anime Adaptation",
-      "source": "MyAnimeList News",
-      "seen_at": "2026-12-18T03:48:28.378888+06:00"
-    },
-    {
-      "title": "The Walking Dead Confirms Two Sequel TV Shows, Including the Biggest Villain’s Return",
-      "score": 77,
-      "pattern": "",
-      "priority_type": "New Season / Sequel",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T03:48:28.379102+06:00"
-    },
-    {
-      "title": "Star Tripper Manga Gets Anime in 2027",
-      "score": 90,
-      "pattern": "",
-      "priority_type": "Manga → Anime Adaptation",
-      "source": "Anime Corner",
-      "seen_at": "2026-12-18T09:54:52.122755+06:00"
-    },
-    {
-      "title": "Attack on Titan Live-Action Movie Finds Its Director But Jurassic Park Fans Might Have Mixed Feelings",
-      "score": 88,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T09:54:52.122924+06:00"
-    },
-    {
-      "title": "First Look at the Official Man of Tomorrow Logo Revealed by Warner Bros.",
-      "score": 88,
-      "pattern": "",
-      "priority_type": "New Season / Sequel",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T09:54:52.123057+06:00"
-    },
-    {
-      "title": "The New Marvel Zombies Changed Thanks to Spider-Man’s MCU Villains & It All Ties Into Daredevil’s World Too",
-      "score": 88,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T09:54:52.123217+06:00"
-    },
-    {
-      "title": "Cherry and Virgin Anime Film Reveals March 19 Opening in Trailer",
-      "score": 88,
-      "pattern": "",
-      "priority_type": "Major Anime Movie",
-      "source": "Anime News Network",
-      "seen_at": "2026-12-18T09:54:52.123283+06:00"
-    },
-    {
-      "title": "Avengers: Doomsday Finally Settles Cillian Murphy Rumors With Doctor Doom Detail",
-      "score": 85,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T09:54:52.123614+06:00"
-    },
-    {
-      "title": "Stefano Simeone's Fight Back Cosmo At Image Comics For March 2027",
-      "score": 85,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T09:54:52.123673+06:00"
-    },
-    {
-      "title": "Avengers: Doomsday Finally Reveals If Ryan Reynolds’ Deadpool Is in the Movie",
-      "score": 85,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T09:54:52.123797+06:00"
-    },
-    {
-      "title": "The Wrong Way to Use Healing Magic Season 2 Anime Unveils Teaser Trailer, Visual, July 2027 Premiere",
-      "score": 85,
-      "pattern": "",
-      "priority_type": "Major Trailer / PV",
-      "source": "Anime News Network",
-      "seen_at": "2026-12-18T09:54:52.123882+06:00"
-    },
-    {
-      "title": "The Worst Batman Story Ever Is Actually Good and It’s Not Just Because of Jim Lee’s Art",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major DC News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T09:54:52.124040+06:00"
-    },
-    {
-      "title": "Dragon Ball Officially Brings Back Goku's Rare '80s Design After Nearly 38 Years",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "CBR",
-      "seen_at": "2026-12-18T09:54:52.124362+06:00"
-    },
-    {
-      "title": "DC Has an All-New Robin, and He’s the First With Superpowers",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major DC News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T09:54:52.124498+06:00"
-    },
-    {
-      "title": "Crazy Taxi Gets A Prequel In March 2027",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major DC News",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T09:54:52.124774+06:00"
-    },
-    {
-      "title": "5 DC Comics You Missed in 2026 That Are Actually Incredible",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major DC News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T09:54:52.124913+06:00"
-    },
-    {
-      "title": "14 Marvel Comics March 2027 Solicits, Frankensteined",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T09:54:52.124964+06:00"
-    },
-    {
-      "title": "Marvel Writer Burns Avengers: The Kang Dynasty Script in Hilarious Short Film About His MCU Career",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T09:54:52.125109+06:00"
-    },
-    {
-      "title": "This Controversial 1971 Amazing Spider-Man Helped Change Comic Books Forever",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T09:54:52.125236+06:00"
-    },
-    {
-      "title": "Does Avengers: Doomsday Mention Kang? Fate of Jonathan Majors’ MCU Character Revealed",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T09:54:52.125367+06:00"
-    },
-    {
-      "title": "New Artisan Edition 1/6 Scale Captain America Revealed by Hot Toys",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T09:54:52.125434+06:00"
-    },
-    {
-      "title": "Marvel reveals ‘Midnight’ #3 uncloaked covers and teases terrifying new Spider-Man villain",
-      "score": 83,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "AIPT",
-      "seen_at": "2026-12-18T09:54:52.125752+06:00"
-    },
-    {
-      "title": "Is Tom Holland’s Spider-Man in Avengers: Doomsday? Definitive Answer Finally Revealed",
-      "score": 83,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T09:54:52.125889+06:00"
-    },
-    {
-      "title": "Is Scarlet Witch in Avengers: Doomsday? Answer Finally Revealed",
-      "score": 83,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T09:54:52.126008+06:00"
-    },
-    {
-      "title": "The new Buffy and Angel comics will hit stands on March 10",
-      "score": 83,
-      "pattern": "",
-      "priority_type": "Major Comic Announcement",
-      "source": "The Beat",
-      "seen_at": "2026-12-18T09:54:52.126076+06:00"
-    },
-    {
-      "title": "Jumanji: Open World Final Trailer Gives Kevin Hart a New Superpower in Dwayne Johnson Movie",
-      "score": 83,
-      "pattern": "",
-      "priority_type": "Major Trailer / PV",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T09:54:52.126210+06:00"
-    },
-    {
-      "title": "Stephen Amell Is Ready to Play Green Arrow Again, With or Without DC Studios",
-      "score": 82,
-      "pattern": "",
-      "priority_type": "Major Anime Movie",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T09:54:52.126368+06:00"
-    },
-    {
-      "title": "4 Uniquely Rare PSA 10 Pokémon Cards from 1997 Combine for a Towering $126.6k in Recent Auction",
-      "score": 82,
-      "pattern": "",
-      "priority_type": "Major Franchise Update",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T09:54:52.126538+06:00"
-    },
-    {
-      "title": "Dylan O’Brien Joins Cult Horror Movie Remake, Taking Over a Role Anthony Hopkins Originated",
-      "score": 82,
-      "pattern": "",
-      "priority_type": "Major Anime Movie",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T09:54:52.126690+06:00"
-    },
-    {
-      "title": "Are Doctor Doom’s Three Witches’ Identities Finally Revealed in Avengers: Doomsday? Check Here",
-      "score": 81,
-      "pattern": "",
-      "priority_type": "Major Anime Movie",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T09:54:52.126823+06:00"
-    },
-    {
-      "title": "Loki’s Avengers: Doomsday Role Is Massively Disappointing MCU Fans, Here’s Why",
-      "score": 81,
-      "pattern": "",
-      "priority_type": "Major Anime Movie",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T09:54:52.127165+06:00"
-    },
-    {
-      "title": "Avengers: Doomsday Finally Answers if Hugh Jackman’s Wolverine Really Returns",
-      "score": 80,
-      "pattern": "",
-      "priority_type": "Major Manga Return / Hiatus",
-      "source": "SuperHeroHype",
-      "seen_at": "2026-12-18T09:54:52.127291+06:00"
-    },
-    {
-      "title": "TOLDJA! Stephanie Williams' TMNT April O'Neil Comic With Emma Kubert",
-      "score": 80,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T09:54:52.127363+06:00"
-    },
-    {
-      "title": "New Buffy &#038; Angel Series Launch March 10th, 2027, 30 Years After Debut",
-      "score": 80,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T09:54:52.127441+06:00"
-    },
-    {
-      "title": "Ted: The Animated Series Producers Address Blaire’s Absence & Tease Future Appearances (Exclusive)",
-      "score": 80,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T09:54:52.127580+06:00"
-    },
-    {
-      "title": "Dynamite Launches Vampirella LEGO Build Fan Contest With $500 Prize",
-      "score": 80,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T09:54:52.127638+06:00"
-    },
-    {
-      "title": "New Supernatural Series With Sam &#038; Dean Winchester Will Launch In 2027",
-      "score": 80,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T09:54:52.127703+06:00"
-    },
-    {
-      "title": "I Predict&#8230; Gris Grimly's Elvira Tarot Deck In Comic Shops In March",
-      "score": 80,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T09:54:52.127776+06:00"
-    },
-    {
-      "title": "7 Classic Adult Swim Anime That Have Aged Like Milk",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Major Anime Announcement",
-      "source": "CBR",
-      "seen_at": "2026-12-18T09:54:52.128086+06:00"
-    },
-    {
-      "title": "5 Unforgettable Justice League Vs. Suicide Squad One-On-One Fights",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Major DC News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T09:54:52.128226+06:00"
-    },
-    {
-      "title": "5 Great Films Where the Hero Became the Villain (or Vice Versa)",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Major Marvel News",
-      "source": "ComicBook.com",
-      "seen_at": "2026-12-18T09:54:52.128354+06:00"
-    },
-    {
-      "title": "19 DC Comics March 2027 Solicits, Filtered And Frankensteined",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Major DC News",
-      "source": "Bleeding Cool",
-      "seen_at": "2026-12-18T09:54:52.128411+06:00"
-    },
     {
       "title": "Bruce Banner Gets a Tragic New Origin in Fantastic Four: Incursions #1 Preview [Exclusive]",
       "score": 79,
@@ -109167,27 +108855,811 @@
       "priority_type": "Major Anime Movie",
       "source": "ComicBook.com",
       "seen_at": "2026-12-20T02:53:07.785159+06:00"
+    },
+    {
+      "title": "The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "Anime News Network",
+      "seen_at": "2026-12-20T05:43:14.126624+06:00"
+    },
+    {
+      "title": "Code Geass Star Chaser Aspal Reveals New Trailer, Seven Additional Cast Members and March 5 Premiere",
+      "score": 78,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "Anime Corner",
+      "seen_at": "2026-12-20T05:43:14.126801+06:00"
+    },
+    {
+      "title": "Manga 'Midori no Makibao' Gets New Anime for Spring 2027",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "Manga → Anime Adaptation",
+      "source": "MyAnimeList News",
+      "seen_at": "2026-12-20T05:43:14.127204+06:00"
+    },
+    {
+      "title": "Manga 'Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.' Gets Anime Adaptation",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "Manga → Anime Adaptation",
+      "source": "MyAnimeList News",
+      "seen_at": "2026-12-20T05:43:14.127536+06:00"
+    },
+    {
+      "title": "The Walking Dead Gets 2-Season Anime Adaptation Set In Tokyo",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "Manga → Anime Adaptation",
+      "source": "Anime Hunch",
+      "seen_at": "2026-12-20T05:43:14.127762+06:00"
+    },
+    {
+      "title": "My Hero Academia Spinoff Sparks Hope for Season 3 Return With New Update Ahead of Jump Festa 2027",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "New Season / Sequel",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:43:14.128074+06:00"
+    },
+    {
+      "title": "Crunchyroll Reveals Packed Winter 2027 English Dub Schedule for January (With Big Returns & Debuts)",
+      "score": 76,
+      "pattern": "",
+      "priority_type": "Major Manga Return / Hiatus",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:43:14.128346+06:00"
+    },
+    {
+      "title": "Rogue Trooper Trailer Brings 45 Years of Comic Book Lore to Life for the First Time – WATCH",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:43:14.128646+06:00"
+    },
+    {
+      "title": "Full List Of Marvel \"Special Thanks\" Credits For Avengers: Doomsday",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Marvel News",
+      "source": "Bleeding Cool",
+      "seen_at": "2026-12-20T05:43:14.128711+06:00"
+    },
+    {
+      "title": "Alex Kurtzman to leave CBS Studios as HBO eyes new STAR TREK series",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "Major Franchise Update",
+      "source": "The Beat",
+      "seen_at": "2026-12-20T05:43:14.128812+06:00"
+    },
+    {
+      "title": "Koei Tecmo Announces Romance of the Three Kingdoms 15 Game",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "Major Franchise Update",
+      "source": "Anime News Network",
+      "seen_at": "2026-12-20T05:43:14.128909+06:00"
+    },
+    {
+      "title": "Shingo Natsume and MADHOUSE's Original Anime Movie ghost – end of night Reveals New Preview Images",
+      "score": 76,
+      "pattern": "",
+      "priority_type": "Major Anime Movie",
+      "source": "Anime Corner",
+      "seen_at": "2026-12-20T05:43:14.129094+06:00"
+    },
+    {
+      "title": "5 Terrible Spider-Man Villains That Are 1 Upgrade Away From Being Terrifying",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Marvel News",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:43:14.129358+06:00"
+    },
+    {
+      "title": "3 Biggest Shonen Jump Anime Ending in 2027 That We’re Not Ready to Say Goodbye To",
+      "score": 76,
+      "pattern": "",
+      "priority_type": "Major Manga Ending",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:43:14.129625+06:00"
+    },
+    {
+      "title": "David Corenswet Debunks Reports of Supergirl’s Reduced Role in Man of Tomorrow",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major DC News",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:43:14.129889+06:00"
+    },
+    {
+      "title": "Inde Navarrette Just Nailed What Makes Rogue So Complex & It’s Good News for Comic Fans",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "Major Anime Movie",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:43:14.130181+06:00"
+    },
+    {
+      "title": "Avengers: Doomsday Officially Joins the Worst MCU Club to Be In, And There’s Only 4 Movies in It",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "Major Anime Movie",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:43:14.130473+06:00"
+    },
+    {
+      "title": "What Is Infinity Vision? New Avengers: Doomsday Format Isn’t What You Think",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Marvel News",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:43:14.130679+06:00"
+    },
+    {
+      "title": "DC Comics Solicits Batman: Justice Year For March 2027",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major DC News",
+      "source": "Bleeding Cool",
+      "seen_at": "2026-12-20T05:43:14.130790+06:00"
+    },
+    {
+      "title": "Absolute Justice Blind Bags With Jim Lee, Dan Mora, Mark Brooks &#038; More",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major DC News",
+      "source": "Bleeding Cool",
+      "seen_at": "2026-12-20T05:43:14.130942+06:00"
+    },
+    {
+      "title": "Tom King's A Once Crowded Sky Becomes A Superhero Comic In 2027",
+      "score": 75,
+      "pattern": "",
+      "priority_type": "Major Anime Announcement",
+      "source": "Bleeding Cool",
+      "seen_at": "2026-12-20T05:43:14.131079+06:00"
+    },
+    {
+      "title": "SCOOP: Full Official Titan Comics March 2027 Solicits &#038; Solicitations",
+      "score": 80,
+      "pattern": "",
+      "priority_type": "Major Anime Announcement",
+      "source": "Bleeding Cool",
+      "seen_at": "2026-12-20T05:43:14.131219+06:00"
+    },
+    {
+      "title": "Monster Strike Franchise's Mera×Death: Shinigami to Boku no Ijō na Koi TV Anime Reveals Ending Theme Song Artist",
+      "score": 76,
+      "pattern": "",
+      "priority_type": "Major Manga Ending",
+      "source": "Anime News Network",
+      "seen_at": "2026-12-20T05:43:14.131373+06:00"
+    },
+    {
+      "title": "The Apothecary Diaries Anime Film Opens at #2, Godzilla Minus Zero Stays at #3",
+      "score": 80,
+      "pattern": "",
+      "priority_type": "Major Anime Announcement",
+      "source": "Anime News Network",
+      "seen_at": "2026-12-20T05:43:14.131513+06:00"
+    },
+    {
+      "title": "Makoto Shinkai Reveals New Movie Window between us",
+      "score": 76,
+      "pattern": "",
+      "priority_type": "Major Anime Movie",
+      "source": "Anime Corner",
+      "seen_at": "2026-12-20T05:43:14.131613+06:00"
+    },
+    {
+      "title": "Makoto Shinkai Announces 'Mado' Anime Movie for 2027",
+      "score": 76,
+      "pattern": "",
+      "priority_type": "Major Anime Movie",
+      "source": "MyAnimeList News",
+      "seen_at": "2026-12-20T05:43:14.131920+06:00"
+    },
+    {
+      "title": "7 Years Ago, The Biggest Live-Action Superhero Crossover Released With Over 60 Different Characters & It’s Not Endgame",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Marvel News",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:43:14.132231+06:00"
+    },
+    {
+      "title": "Star Wars: Starfighter Confirms New Cast Member as Severance Star Joins Franchise",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "Major Anime Movie",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:43:14.132479+06:00"
+    },
+    {
+      "title": "Dominic McLaughlin’s Harry Potter Episodes 1 & 2 Reactions Are All Saying the Same Things",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Anime Announcement",
+      "source": "SuperHeroHype",
+      "seen_at": "2026-12-20T05:43:14.132744+06:00"
+    },
+    {
+      "title": "Dune: Part Three Ending Explains Who Dies & Who Lives in Muad’Dib’s Reign",
+      "score": 75,
+      "pattern": "",
+      "priority_type": "Major Manga Ending",
+      "source": "SuperHeroHype",
+      "seen_at": "2026-12-20T05:43:14.133030+06:00"
+    },
+    {
+      "title": "Sakana Sakatsuki's Star Tripper Manga Gets TV Anime in 2027",
+      "score": 80,
+      "pattern": "",
+      "priority_type": "Major Anime Announcement",
+      "source": "Anime News Network",
+      "seen_at": "2026-12-20T05:43:14.133123+06:00"
+    },
+    {
+      "title": "Monogatari Off & Monster Season Anime's New Episode Previewed in Video",
+      "score": 80,
+      "pattern": "",
+      "priority_type": "Major Anime Announcement",
+      "source": "Anime News Network",
+      "seen_at": "2026-12-20T05:43:14.133226+06:00"
+    },
+    {
+      "title": "MyGO and Ave Mujica Anime Sequel Reveals Main Trailer, Key Visual, Theme Songs",
+      "score": 78,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "Anime Corner",
+      "seen_at": "2026-12-20T05:43:14.133353+06:00"
+    },
+    {
+      "title": "5 Shows That Failed Their Characters in the End & Fans Still Haven’t Forgiven 1",
+      "score": 81,
+      "pattern": "",
+      "priority_type": "Major Manga Ending",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:43:14.133619+06:00"
+    },
+    {
+      "title": "This MCU Movie Had The Best Build-Up For Thanos & He Doesn’t Even Appear In It",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "Major Anime Movie",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:43:14.133907+06:00"
+    },
+    {
+      "title": "Super Sonic Monthly #9: EXCLUSIVE Amy Rose horror comic reveal and fan questions reopen!",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Anime Announcement",
+      "source": "AIPT",
+      "seen_at": "2026-12-20T05:43:14.134083+06:00"
+    },
+    {
+      "title": "Overhated & Underrated: X-Men: The Last Stand is the Most Overhated Movie",
+      "score": 76,
+      "pattern": "routine_review",
+      "priority_type": "Major Anime Movie",
+      "source": "CBR",
+      "seen_at": "2026-12-20T05:43:14.134187+06:00"
+    },
+    {
+      "title": "Avengers: Doomsday Stars Joke About Robert Pattinson’s Absence From the MCU Movie",
+      "score": 81,
+      "pattern": "",
+      "priority_type": "Major Anime Movie",
+      "source": "SuperHeroHype",
+      "seen_at": "2026-12-20T05:43:14.134310+06:00"
+    },
+    {
+      "title": "Sakamoto Days Season 2 Drops Action-Packed Trailer Ahead of January Premiere – Watch Now",
+      "score": 90,
+      "pattern": "",
+      "priority_type": "Major Manga Announcement",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.789104+06:00"
+    },
+    {
+      "title": "Snoopy's Best Stories Are Officially Confirmed For A Major Re-Release",
+      "score": 89,
+      "pattern": "",
+      "priority_type": "Major Marvel News",
+      "source": "CBR",
+      "seen_at": "2026-12-20T05:45:10.789487+06:00"
+    },
+    {
+      "title": "What Is Doomsday’s Battleworld? Marvel’s Secret Wars Location Explained",
+      "score": 88,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.789683+06:00"
+    },
+    {
+      "title": "Naruto Officially Returning in 2027 With New Manga From Original Creator – Watch Trailer",
+      "score": 88,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.789903+06:00"
+    },
+    {
+      "title": "Kagurabachi Confirms Anime Release Date With First Look at Its Biggest Villain – Watch New Trailer",
+      "score": 88,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.790136+06:00"
+    },
+    {
+      "title": "Avengers: Doomsday’s Post-Credit Scene Recreated by Local Theater After Infinity Vision Controversy – WATCH",
+      "score": 88,
+      "pattern": "",
+      "priority_type": "Major Marvel News",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.790366+06:00"
+    },
+    {
+      "title": "Naruto’s New Live-Action Movie Needs to Avoid Dragon Ball’s Biggest Mistake",
+      "score": 87,
+      "pattern": "",
+      "priority_type": "Major Anime Movie",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.790592+06:00"
+    },
+    {
+      "title": "Doomsday Shatters Record for Biggest Opening Day Box Office Set By Another MCU Movie",
+      "score": 87,
+      "pattern": "",
+      "priority_type": "Major Anime Movie",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.790803+06:00"
+    },
+    {
+      "title": "Robert Downey Jr.’s Stint as Doctor Doom Is a Perfect Reversal of When Doctor Doom Became Iron Man",
+      "score": 87,
+      "pattern": "",
+      "priority_type": "Major DC News",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.791068+06:00"
+    },
+    {
+      "title": "Outlast Video Games Officially Headed to the Big Screen, With Original Writer Returning",
+      "score": 86,
+      "pattern": "",
+      "priority_type": "Major Manga Return / Hiatus",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.791280+06:00"
+    },
+    {
+      "title": "A Major Anime Reboot’s English Dub Finally Confirms Season 3 Release Date",
+      "score": 86,
+      "pattern": "",
+      "priority_type": "New Season / Sequel",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.791494+06:00"
+    },
+    {
+      "title": "Universal Monsters: The Bride of Frankenstein Lives #3 Preview",
+      "score": 85,
+      "pattern": "",
+      "priority_type": "Major Anime Announcement",
+      "source": "Bleeding Cool",
+      "seen_at": "2026-12-20T05:45:10.791973+06:00"
+    },
+    {
+      "title": "New Harry Potter Star Gets Daniel Radcliffe's Seal of Approval After Officially Meeting: 'He's Incredible'",
+      "score": 85,
+      "pattern": "",
+      "priority_type": "Major Anime Announcement",
+      "source": "CBR",
+      "seen_at": "2026-12-20T05:45:10.792409+06:00"
+    },
+    {
+      "title": "Nue’s Exorcist Expands Anime Cast Ahead of 2027 Launch – Watch New Trailer",
+      "score": 85,
+      "pattern": "",
+      "priority_type": "Major Marvel News",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.792614+06:00"
+    },
+    {
+      "title": "Official Dynamite March 2027 Full Solicits: Buffy, Angel And X-Files",
+      "score": 85,
+      "pattern": "",
+      "priority_type": "Major Anime Announcement",
+      "source": "Bleeding Cool",
+      "seen_at": "2026-12-20T05:45:10.792715+06:00"
+    },
+    {
+      "title": "Knull vs. Galactus: Who Wins & Is the Symbiote God Marvel’s Most Powerful Villain",
+      "score": 84,
+      "pattern": "",
+      "priority_type": "Major Marvel News",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.792954+06:00"
+    },
+    {
+      "title": "Amazing Spider-Man #1006 Preview: Peter Gets an Offer",
+      "score": 84,
+      "pattern": "",
+      "priority_type": "Major Marvel News",
+      "source": "Bleeding Cool",
+      "seen_at": "2026-12-20T05:45:10.793423+06:00"
+    },
+    {
+      "title": "5 Comic Book Characters That Desperately Need Their Own Movies (None of Them Are Marvel Or DC)",
+      "score": 84,
+      "pattern": "",
+      "priority_type": "Major Marvel News",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.793658+06:00"
+    },
+    {
+      "title": "5 Best Marvel Games Featuring Doctor Doom to Play After Seeing Avengers: Doomsday",
+      "score": 84,
+      "pattern": "",
+      "priority_type": "Major Marvel News",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.793870+06:00"
+    },
+    {
+      "title": "The Flash #40 Preview: Wally West Loses His Speed",
+      "score": 84,
+      "pattern": "",
+      "priority_type": "Major DC News",
+      "source": "Bleeding Cool",
+      "seen_at": "2026-12-20T05:45:10.794365+06:00"
+    },
+    {
+      "title": "Gambit’s Massive New X-Men Team: Every Member and Their Powers, Explained",
+      "score": 84,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "CBR",
+      "seen_at": "2026-12-20T05:45:10.794889+06:00"
+    },
+    {
+      "title": "Narnia Director Breaks Silence on Backlash to Meryl Streep’s Aslan Voice & Calls for Recasting the Character",
+      "score": 84,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.795132+06:00"
+    },
+    {
+      "title": "Legendary Anime Reboot Confirms Season 2 Release Date With New Trailer – Watch",
+      "score": 84,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.795346+06:00"
+    },
+    {
+      "title": "Avengers: Doomsday’s Real Post-Credits Scene Is Actually in the Movie, And It Brings the MCU Back to Where It Started",
+      "score": 82,
+      "pattern": "",
+      "priority_type": "Major Anime Movie",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.795610+06:00"
+    },
+    {
+      "title": "Contra Gets A Comic Book In Mad Cave Studios March 2027 Full Solicits",
+      "score": 82,
+      "pattern": "",
+      "priority_type": "Major Comic Announcement",
+      "source": "Bleeding Cool",
+      "seen_at": "2026-12-20T05:45:10.795697+06:00"
+    },
+    {
+      "title": "Disney Villains Anime Shares New Look Teasers for Season 2 With Disney+ – Watch Now",
+      "score": 82,
+      "pattern": "",
+      "priority_type": "New Season / Sequel",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.795937+06:00"
+    },
+    {
+      "title": "5 Things Dune: Part Three Changes from the Book & 1 of Them Is a Major Twist",
+      "score": 81,
+      "pattern": "",
+      "priority_type": "Major Manga Ending",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.796154+06:00"
+    },
+    {
+      "title": "The Apothecary Diaries Is Getting a New Competitor in Winter 2027",
+      "score": 80,
+      "pattern": "",
+      "priority_type": "Major Anime Announcement",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.796352+06:00"
+    },
+    {
+      "title": "Crossed Hearts reveals December lineup, including BLush Club titles",
+      "score": 80,
+      "pattern": "",
+      "priority_type": "Major Anime Announcement",
+      "source": "The Beat",
+      "seen_at": "2026-12-20T05:45:10.796485+06:00"
+    },
+    {
+      "title": "Seven Seas’ 12 Days of Licenses – Day 8",
+      "score": 80,
+      "pattern": "",
+      "priority_type": "Major Anime Announcement",
+      "source": "The Beat",
+      "seen_at": "2026-12-20T05:45:10.796608+06:00"
+    },
+    {
+      "title": "10 Anime Series You Can Finish in a Weekend That Are 10/10, No Notes",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Anime Announcement",
+      "source": "CBR",
+      "seen_at": "2026-12-20T05:45:10.796989+06:00"
+    },
+    {
+      "title": "10 Masterpiece Fantasy Books That Feel Like Anime",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Anime Announcement",
+      "source": "CBR",
+      "seen_at": "2026-12-20T05:45:10.797491+06:00"
+    },
+    {
+      "title": "The Walking Dead Is Entering Its Boldest New Era Since 2010",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Anime Announcement",
+      "source": "CBR",
+      "seen_at": "2026-12-20T05:45:10.797574+06:00"
+    },
+    {
+      "title": "5 ’80s DC Villains That Could Conquer the DC Multiverse Including Gotham’s Most Dangerous Crime Lord",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major DC News",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.797806+06:00"
+    },
+    {
+      "title": "Yen Press Announces 10 New Licenses",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Creator / Publisher News",
+      "source": "The Beat",
+      "seen_at": "2026-12-20T05:45:10.797978+06:00"
+    },
+    {
+      "title": "Miles Morales: Spider-Man #5 Preview: Miles Looks for a Lead",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Marvel News",
+      "source": "Bleeding Cool",
+      "seen_at": "2026-12-20T05:45:10.798081+06:00"
+    },
+    {
+      "title": "DC Just Fixed Absolute Superman’s Biggest Problem With the Real Man of Steel",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major DC News",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.798302+06:00"
+    },
+    {
+      "title": "Comics Creators React To&#8230; Avengers: Doomsday",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Marvel News",
+      "source": "Bleeding Cool",
+      "seen_at": "2026-12-20T05:45:10.798387+06:00"
+    },
+    {
+      "title": "Zatanna #9 Preview: Zatanna Puts Paint to Work",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major DC News",
+      "source": "Bleeding Cool",
+      "seen_at": "2026-12-20T05:45:10.798502+06:00"
+    },
+    {
+      "title": "55 Years Ago, Marvel Changed One Of Its Original X-Men In a Drastic Manner & Started His Road to Ruin",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Marvel News",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.798753+06:00"
+    },
+    {
+      "title": "Samuel L. Jackson Addresses Doomsday Absence After Missing Mutiple Avengers Movies",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Marvel News",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.798977+06:00"
+    },
+    {
+      "title": "Avengers: Doomsday’s Massive Opening Fight Is a Marvel Crossover 26 Years in the Making",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major Marvel News",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.799177+06:00"
+    },
+    {
+      "title": "A New Origin For Batman And The Justice League Coming In 2027",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Major DC News",
+      "source": "Bleeding Cool",
+      "seen_at": "2026-12-20T05:45:10.799280+06:00"
+    },
+    {
+      "title": "Love Live! Hasunosora Anime Releases Story Teaser Trailer",
+      "score": 78,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "Anime Corner",
+      "seen_at": "2026-12-20T05:45:10.799367+06:00"
+    },
+    {
+      "title": "Good Day to You, How About a Game? Anime Reveals Teaser Visual, Trailer, Main Cast",
+      "score": 78,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "Anime Corner",
+      "seen_at": "2026-12-20T05:45:10.799477+06:00"
+    },
+    {
+      "title": "Kagurabachi Anime Reveals Release Date, Trailer & Sojo’s Voice Actor",
+      "score": 78,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "Anime Hunch",
+      "seen_at": "2026-12-20T05:45:10.799693+06:00"
+    },
+    {
+      "title": "Fifth 'Boku no Hero Academia' Anime Movie Announced",
+      "score": 78,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "MyAnimeList News",
+      "seen_at": "2026-12-20T05:45:10.799884+06:00"
+    },
+    {
+      "title": "Jujutsu Kaisen Season 4 Trailer, October 2027 Premiere Revealed",
+      "score": 78,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "Anime Corner",
+      "seen_at": "2026-12-20T05:45:10.799975+06:00"
+    },
+    {
+      "title": "Girl Meets Rock Anime Reveals Teaser Trailer, Main Cast",
+      "score": 78,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "Anime Corner",
+      "seen_at": "2026-12-20T05:45:10.800057+06:00"
+    },
+    {
+      "title": "Kagurabachi Anime Finally Gets Official 2027 Release Date With New Trailer",
+      "score": 78,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "CBR",
+      "seen_at": "2026-12-20T05:45:10.800168+06:00"
+    },
+    {
+      "title": "Phantom Busters Anime Reveals Character Trailer, Visual",
+      "score": 78,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "Anime Corner",
+      "seen_at": "2026-12-20T05:45:10.800241+06:00"
+    },
+    {
+      "title": "Ultimate Exorcist Kiyoshi Anime Reveals First Teaser Trailer, Main Cast, 2028 Release Date",
+      "score": 78,
+      "pattern": "",
+      "priority_type": "Major Trailer / PV",
+      "source": "Anime Corner",
+      "seen_at": "2026-12-20T05:45:10.800343+06:00"
+    },
+    {
+      "title": "My Hero Academia to Return in New Movie With Missing Story From Original Creator",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "Major Anime Movie",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.800547+06:00"
+    },
+    {
+      "title": "Is Scarlet Witch in Avengers: Doomsday? Elizabeth Olsen’s MCU Future Gets an Answer",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "Major Anime Movie",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.800756+06:00"
+    },
+    {
+      "title": "Dune Explained: The Full Story of Part 1, Part 2 & Part 3",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "New Season / Sequel",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.800959+06:00"
+    },
+    {
+      "title": "29 Years Ago, The Sequel to An Iconic Slasher Movie Hit Theaters & The Franchise Returns for Part 8 in 2028",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "New Season / Sequel",
+      "source": "ComicBook.com",
+      "seen_at": "2026-12-20T05:45:10.801182+06:00"
+    },
+    {
+      "title": "Official Vault Comics March 2027 Full Solicits &#038; Solicitations",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "Major Comic Announcement",
+      "source": "Bleeding Cool",
+      "seen_at": "2026-12-20T05:45:10.801274+06:00"
+    },
+    {
+      "title": "Marvel's Original Avengers 5 Writer Burns Scrapped MCU Movie's Script as Doomsday Opens",
+      "score": 76,
+      "pattern": "",
+      "priority_type": "Major Anime Movie",
+      "source": "CBR",
+      "seen_at": "2026-12-20T05:45:10.801357+06:00"
+    },
+    {
+      "title": "Donnie Darko Sequel Plans With Jake Gyllenhaal's Return Revealed by Original Director",
+      "score": 76,
+      "pattern": "",
+      "priority_type": "New Season / Sequel",
+      "source": "CBR",
+      "seen_at": "2026-12-20T05:45:10.801433+06:00"
+    },
+    {
+      "title": "Oblivion Battery Season 2 Reveals New Key Visual Ahead of April 2027 Premiere",
+      "score": 76,
+      "pattern": "",
+      "priority_type": "New Season / Sequel",
+      "source": "Anime Corner",
+      "seen_at": "2026-12-20T05:45:10.801533+06:00"
     }
   ],
   "adaptive_metrics": {
-    "raw_discovered": 540,
-    "pre_cerebras_rejected": 14363,
-    "hard_rejected": 8051,
-    "duplicate_rejected": 2561,
+    "raw_discovered": 552,
+    "pre_cerebras_rejected": 14391,
+    "hard_rejected": 8062,
+    "duplicate_rejected": 2570,
     "learned_rejected": 0,
-    "passed_to_cerebras": 25867,
-    "cerebras_ranked": 2441,
+    "passed_to_cerebras": 25923,
+    "cerebras_ranked": 2450,
     "published": 1092,
-    "estimated_candidates_avoided": 14363,
+    "estimated_candidates_avoided": 14391,
     "reader_extra_published": 64
   },
   "source_quality": {
     "comicbook.com": {
-      "observations": 7562,
-      "low_score_count": 3499,
-      "total_score": 614649,
+      "observations": 7591,
+      "low_score_count": 3510,
+      "total_score": 617057,
       "avg_score": 81.3,
-      "last_seen": "2026-12-20T02:53:07.785469+06:00"
+      "last_seen": "2026-12-20T05:45:10.801998+06:00"
     },
     "dc.com": {
       "observations": 2,
@@ -109204,11 +109676,11 @@
       "last_seen": "2026-12-18T17:59:13.258840+06:00"
     },
     "bleedingcool.com": {
-      "observations": 3007,
-      "low_score_count": 1733,
-      "total_score": 241958,
+      "observations": 3017,
+      "low_score_count": 1738,
+      "total_score": 242771,
       "avg_score": 80.5,
-      "last_seen": "2026-12-20T02:53:07.785420+06:00"
+      "last_seen": "2026-12-20T05:45:10.802005+06:00"
     },
     "crunchyroll.com": {
       "observations": 145,
@@ -109218,18 +109690,18 @@
       "last_seen": "2026-09-26T03:06:03.055568+06:00"
     },
     "animecorner.me": {
-      "observations": 554,
-      "low_score_count": 249,
-      "total_score": 45400,
+      "observations": 561,
+      "low_score_count": 256,
+      "total_score": 45944,
       "avg_score": 81.9,
-      "last_seen": "2026-12-20T02:53:07.785461+06:00"
+      "last_seen": "2026-12-20T05:45:10.802026+06:00"
     },
     "cbr.com": {
-      "observations": 1557,
-      "low_score_count": 1125,
-      "total_score": 122927,
+      "observations": 1566,
+      "low_score_count": 1131,
+      "total_score": 123652,
       "avg_score": 79.0,
-      "last_seen": "2026-12-20T02:53:07.785441+06:00"
+      "last_seen": "2026-12-20T05:45:10.802019+06:00"
     },
     "oricon.co.jp": {
       "observations": 11,
@@ -109239,11 +109711,11 @@
       "last_seen": "2026-09-23T16:46:46.693617+06:00"
     },
     "myanimelist.net": {
-      "observations": 333,
-      "low_score_count": 122,
-      "total_score": 27519,
+      "observations": 334,
+      "low_score_count": 123,
+      "total_score": 27597,
       "avg_score": 82.6,
-      "last_seen": "2026-12-20T02:53:07.785275+06:00"
+      "last_seen": "2026-12-20T05:45:10.801935+06:00"
     },
     "anitrendz.net": {
       "observations": 9,
@@ -109281,18 +109753,18 @@
       "last_seen": "2026-09-23T16:46:46.693562+06:00"
     },
     "comicsbeat.com": {
-      "observations": 774,
-      "low_score_count": 361,
-      "total_score": 63245,
+      "observations": 777,
+      "low_score_count": 364,
+      "total_score": 63484,
       "avg_score": 81.7,
-      "last_seen": "2026-12-20T02:53:07.785320+06:00"
+      "last_seen": "2026-12-20T05:45:10.801849+06:00"
     },
     "animehunch.com": {
-      "observations": 101,
-      "low_score_count": 47,
-      "total_score": 8278,
-      "avg_score": 82.0,
-      "last_seen": "2026-12-20T02:53:07.785204+06:00"
+      "observations": 102,
+      "low_score_count": 48,
+      "total_score": 8356,
+      "avg_score": 81.9,
+      "last_seen": "2026-12-20T05:45:10.801927+06:00"
     },
     "marvel.com": {
       "observations": 3,
